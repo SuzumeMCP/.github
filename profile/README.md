@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SuzumeMCP/.github/main/assets/suzumemcp-icon-512.png" width="120" alt="SuzumeMCP" />
+<img src="https://raw.githubusercontent.com/SuzumeMCP/.github/main/assets/suzumemcp-banner.png" width="100%" alt="SuzumeMCP" />
 
 # SuzumeMCP
 
