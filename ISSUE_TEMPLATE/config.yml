@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📖 ドキュメント・公式サイト / Documentation"
+    url: https://suzumemcp.dttjp.com
+    about: "SuzumeMCP の公式サイト・ドキュメントはこちら"
+  - name: "🤝 サポート・質問 / Support"
+    url: https://github.com/SuzumeMCP/.github/blob/main/SUPPORT.md
+    about: "質問・サポート窓口の案内"
+  - name: "🔐 セキュリティ脆弱性の報告 / Report a security vulnerability"
+    url: https://github.com/SuzumeMCP/.github/security/advisories/new
+    about: "脆弱性は Issue ではなく非公開の Security Advisory で報告してください"

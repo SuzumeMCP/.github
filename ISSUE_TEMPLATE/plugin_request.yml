@@ -1,0 +1,63 @@
+name: "🧩 プラグイン要望 / Plugin Request"
+description: "プラグインの作成要望、または既存プラグインの registry 登録リクエスト"
+title: "[Plugin]: "
+labels: ["plugin", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        プラグインに関するリクエストはこのフォームから送ってください。
+        公式プラグインは `SuzumeMCP/plugin-<name>` リポジトリ、コミュニティプラグインは任意のリポジトリを [`plugins`](https://github.com/SuzumeMCP/plugins) の `registry.json` に登録する運用です。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: リクエスト種別
+      options:
+        - Request（こんなプラグインがほしい）
+        - Community（既存プラグインを registry に登録したい）
+        - Official（公式プラグインとして提案）
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: プラグイン名
+      placeholder: "例: discord-bridge"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 概要
+      description: 何をするプラグインか、解決したいことを説明してください
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: リポジトリ URL（Community の場合）
+      placeholder: "https://github.com/owner/repo"
+    validations:
+      required: false
+  - type: input
+    id: language
+    attributes:
+      label: 実装言語（わかれば）
+      placeholder: "例: Go, TypeScript, Python"
+    validations:
+      required: false
+  - type: textarea
+    id: usecase
+    attributes:
+      label: 想定ユースケース
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 確認事項
+      options:
+        - label: 同種のプラグインが既に registry にないか確認しました
+          required: true
+        - label: （Community の場合）公開リポジトリであり、MIT などオープンソースライセンスで配布されています
+          required: false
