@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="SuzumeMCP">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD3E6"/>
+      <stop offset="50%" stop-color="#E3D2FF"/>
+      <stop offset="100%" stop-color="#C4E8FF"/>
+    </linearGradient>
+    <linearGradient id="ctop0" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FFE1EC"/>
+    </linearGradient>
+    <linearGradient id="cbot0" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE1EC"/>
+      <stop offset="100%" stop-color="#FFB0D0"/>
+    </linearGradient>
+    <linearGradient id="ctop1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#ECE5FF"/>
+    </linearGradient>
+    <linearGradient id="cbot1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECE5FF"/>
+      <stop offset="100%" stop-color="#C9B8FF"/>
+    </linearGradient>
+    <linearGradient id="ctop2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2F5FF"/>
+    </linearGradient>
+    <linearGradient id="cbot2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E2F5FF"/>
+      <stop offset="100%" stop-color="#AEE3FF"/>
+    </linearGradient>
+    <filter id="cshadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="0" flood-color="#B795E8" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  
+    <g transform="translate(336,28) scale(0.3)" filter="url(#cshadow)">
+      <rect x="0" y="0" width="305" height="100" rx="50" fill="url(#ctop2)"/>
+      <rect x="115" y="85" width="265" height="100" rx="50" fill="url(#cbot2)"/>
+    </g>
+
+    <g transform="translate(12,92) scale(0.56)" filter="url(#cshadow)">
+      <rect x="0" y="0" width="305" height="100" rx="50" fill="url(#ctop0)"/>
+      <rect x="115" y="85" width="265" height="100" rx="50" fill="url(#cbot0)"/>
+    </g>
+
+    <g transform="translate(348,152) scale(0.28)" filter="url(#cshadow)">
+      <rect x="75" y="0" width="305" height="100" rx="50" fill="url(#ctop1)"/>
+      <rect x="0" y="85" width="265" height="100" rx="50" fill="url(#cbot1)"/>
+    </g>
+
+    <g transform="translate(22,314) scale(0.36)" filter="url(#cshadow)">
+      <rect x="75" y="0" width="305" height="100" rx="50" fill="url(#ctop0)"/>
+      <rect x="0" y="85" width="265" height="100" rx="50" fill="url(#cbot0)"/>
+    </g>
+
+    <g transform="translate(356,286) scale(0.42)" filter="url(#cshadow)">
+      <rect x="0" y="0" width="305" height="100" rx="50" fill="url(#ctop1)"/>
+      <rect x="115" y="85" width="265" height="100" rx="50" fill="url(#cbot1)"/>
+    </g>
+
+    <g transform="translate(44,424) scale(0.31)" filter="url(#cshadow)">
+      <rect x="75" y="0" width="305" height="100" rx="50" fill="url(#ctop2)"/>
+      <rect x="0" y="85" width="265" height="100" rx="50" fill="url(#cbot2)"/>
+    </g>
+  <g transform="translate(28.49,77.35) scale(0.86283)">
+    
+<g fill="#23211E">
+  <path d="M372 190C390 100 340 36 252 24C226 22 222 48 244 56C222 62 228 90 254 92C236 102 246 128 270 128C268 160 276 196 292 220Z"/>
+  <path d="M180 302L74 278C46 274 36 306 62 318C34 326 36 358 68 362C100 372 140 370 190 362Z"/>
+  <path d="M128 296C128 226 196 190 282 200C300 158 340 140 376 144C422 150 450 184 450 232Q476 242 492 254Q472 270 446 276C432 356 362 404 280 404C192 404 128 364 128 296Z"/>
+</g>
+<g fill="none" stroke="#F7F5F0" stroke-linecap="round">
+  <path stroke-width="13" d="M270 62Q318 82 342 136M276 98Q302 112 316 146"/>
+</g>
+<path fill="none" stroke="#F7F5F0" stroke-width="10" stroke-linecap="round" d="M448 236Q436 252 444 272"/>
+<path fill="#23211E" d="M336 290C322 168 222 90 82 92C50 94 50 128 82 134C56 144 66 178 102 176C82 192 98 220 134 212C164 290 266 340 336 290Z"/>
+<path fill="none" stroke="#F7F5F0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M328 266C310 162 216 90 82 92C50 94 50 128 82 134C56 144 66 178 102 176C82 192 98 220 134 212C160 270 214 306 278 301M82 134Q180 134 262 214M102 176Q180 182 236 244M134 212Q186 226 218 268"/>
+<circle cx="392" cy="212" r="18" fill="#F7F5F0"/>
+
+  </g>
+</svg>

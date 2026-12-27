@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/SuzumeMCP/.github/main/assets/suzumemcp-icon-512.png" width="120" alt="SuzumeMCP" />
+
 # SuzumeMCP
 
 **MCP を、どの端末からでも。** / *One MCP hub for every device.*
