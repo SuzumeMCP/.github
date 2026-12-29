@@ -1,4 +1,82 @@
+<!--
+This file applies to every repository in the SuzumeMCP organization.
+English is shown first, followed by Japanese.
+-->
+
 # Security Policy
+
+SuzumeMCP is **self-hosted only** — there is no official cloud or SaaS edition operated by the SuzumeMCP Organization.
+
+## Supported versions
+
+| Channel | Support |
+| :--- | :--- |
+| Stable (latest Stable release on `SuzumeMCP/suzumemcp`) | ✅ Supported |
+| PreRelease (latest Pre-release on `SuzumeMCP/suzumemcp`) | ✅ Supported |
+| Alpha / Nightly (Releases of individual repositories) | ⚠️ Experimental, best effort |
+| Any other older version | ❌ Not supported |
+
+## Reporting a vulnerability
+
+**Please do not report vulnerabilities in public Issues.**
+
+GitHub **Private Vulnerability Reporting** is enabled on all eight SuzumeMCP repositories. To report privately:
+
+1. Open the repository that contains the affected component (for example `SuzumeMCP/core`, `SuzumeMCP/suzumemcp`, `SuzumeMCP/suzumemcp.github.io`).
+2. Open its **Security** tab and choose **Report a vulnerability**.
+3. Fill in the advisory form with as much of the information below as you can.
+
+Or use a private advisory link directly:
+
+| Repository | Private report |
+| :--- | :--- |
+| `.github` (this repository) | <https://github.com/SuzumeMCP/.github/security/advisories/new> |
+| `suzumemcp` | <https://github.com/SuzumeMCP/suzumemcp/security/advisories/new> |
+| `core` | <https://github.com/SuzumeMCP/core/security/advisories/new> |
+| `web` | <https://github.com/SuzumeMCP/web/security/advisories/new> |
+| `plugins` | <https://github.com/SuzumeMCP/plugins/security/advisories/new> |
+| `suzumemcp.github.io` | <https://github.com/SuzumeMCP/suzumemcp.github.io/security/advisories/new> |
+| `apt` | <https://github.com/SuzumeMCP/apt/security/advisories/new> |
+| `rpm` | <https://github.com/SuzumeMCP/rpm/security/advisories/new> |
+
+If you are not sure which repository applies, use the `.github` link above.
+
+There is no security contact email address. Please use GitHub Private Vulnerability Reporting / Security Advisories only.
+
+### What to include
+
+- Affected repository / component and version (e.g. `core` 1.0.0 Stable)
+- Type of vulnerability and impact (e.g. authentication bypass, path traversal)
+- Steps to reproduce / PoC (as far as possible)
+- Potential impact
+- Suggested fix (optional)
+
+### In scope
+
+- `core` / `web` / `plugins` implementations
+- Distributed artifacts (GitHub Releases binaries, `.deb` / `.rpm` / `.apk` / `.exe`)
+- Auto-update JSON endpoints (`https://suzumemcp.dttjp.com/update/stable.json`, `https://suzumemcp.dttjp.com/update/prerelease.json`)
+- Package repository metadata and GPG signing (`https://suzumemcp.dttjp.com/apt/`, `https://suzumemcp.dttjp.com/rpm/`)
+  - 📝 The package repositories and their public keys are **coming soon / not yet published** (see "Safe usage notes" below).
+- GitHub Actions workflows (for example `SuzumeMCP/suzumemcp.github.io`)
+
+## What to expect
+
+- We will acknowledge your report as soon as reasonably possible (best effort).
+- Please keep the details private until a fix is released.
+- After the fix is released, tell us in the Security Advisory if you would like to be credited.
+
+## Safe usage notes
+
+- Download only from official URLs: `https://suzumemcp.dttjp.com` or `https://github.com/SuzumeMCP/.../releases/download/<tag>/...`.
+- Verify the `assets.*.sha256` values in the auto-update JSON.
+- For APT / DNF, enable signature verification with the package repository public key. The package repositories and their public keys are **coming soon / not yet published** — this section will be updated with the exact key locations once they are live.
+
+---
+
+# セキュリティポリシー（日本語）
+
+SuzumeMCP は **セルフホスト専用** です。SuzumeMCP Organization が運営する公式のクラウド版・SaaS 版はありません。
 
 ## サポート対象バージョン
 
@@ -13,13 +91,28 @@
 
 **脆弱性は公開 Issue に書かないでください。**
 
-GitHub の非公開脆弱性報告（Private vulnerability reporting）を使ってください:
+SuzumeMCP の全 8 リポジトリで、GitHub の **非公開脆弱性報告（Private Vulnerability Reporting）** が有効になっています。非公開で報告するには:
 
-1. 対象リポジトリ（例: `SuzumeMCP/core`, `SuzumeMCP/suzumemcp`, `SuzumeMCP/suzumemcp.github.io`）の **Security** タブを開く
-2. **Report a vulnerability** を選択
-3. 下記の情報を可能な範囲で記入する
+1. 影響を受けるコンポーネントのリポジトリ（例: `SuzumeMCP/core`, `SuzumeMCP/suzumemcp`, `SuzumeMCP/suzumemcp.github.io`）を開く
+2. **Security** タブを開き、**Report a vulnerability** を選ぶ
+3. 下記の情報を可能な範囲で入力する
 
-または、この Org の `.github` リポジトリの [Security Advisories](https://github.com/SuzumeMCP/.github/security/advisories/new) からも報告できます。
+または、下の非公開 Advisory リンクを直接使えます:
+
+| リポジトリ | 非公開報告 |
+| :--- | :--- |
+| `.github`（このリポジトリ） | <https://github.com/SuzumeMCP/.github/security/advisories/new> |
+| `suzumemcp` | <https://github.com/SuzumeMCP/suzumemcp/security/advisories/new> |
+| `core` | <https://github.com/SuzumeMCP/core/security/advisories/new> |
+| `web` | <https://github.com/SuzumeMCP/web/security/advisories/new> |
+| `plugins` | <https://github.com/SuzumeMCP/plugins/security/advisories/new> |
+| `suzumemcp.github.io` | <https://github.com/SuzumeMCP/suzumemcp.github.io/security/advisories/new> |
+| `apt` | <https://github.com/SuzumeMCP/apt/security/advisories/new> |
+| `rpm` | <https://github.com/SuzumeMCP/rpm/security/advisories/new> |
+
+どのリポジトリに該当するか分からない場合は、上の `.github` のリンクを使ってください。
+
+セキュリティ用の連絡先メールアドレスはありません。GitHub の非公開脆弱性報告（Private Vulnerability Reporting）／Security Advisories のみを使ってください。
 
 ### 含めてほしい情報
 
@@ -33,9 +126,10 @@ GitHub の非公開脆弱性報告（Private vulnerability reporting）を使っ
 
 - `core` / `web` / `plugins` の実装
 - 配布物（GitHub Releases のバイナリ・`.deb` / `.rpm` / `.apk` / `.exe`）
-- 自動更新 JSON エンドポイント（`https://suzumemcp.dttjp.com/update/stable.json`, `prerelease.json`）
-- パッケージリポジトリ（`https://suzumemcp.dttjp.com/apt/`, `/rpm/`）の GPG 署名・メタデータ
-- GitHub Actions ワークフロー（`SuzumeMCP/suzumemcp.github.io` など）
+- 自動更新 JSON エンドポイント（`https://suzumemcp.dttjp.com/update/stable.json`, `https://suzumemcp.dttjp.com/update/prerelease.json`）
+- パッケージリポジトリのメタデータと GPG 署名（`https://suzumemcp.dttjp.com/apt/`, `https://suzumemcp.dttjp.com/rpm/`）
+  - 📝 パッケージリポジトリとその公開鍵は **準備中（未公開）** です（下の「安全な利用のための注意」を参照）。
+- GitHub Actions ワークフロー（例: `SuzumeMCP/suzumemcp.github.io`）
 
 ## 対応
 
@@ -47,4 +141,4 @@ GitHub の非公開脆弱性報告（Private vulnerability reporting）を使っ
 
 - ダウンロードは必ず公式 URL（`https://suzumemcp.dttjp.com` または `https://github.com/SuzumeMCP/.../releases/download/<tag>/...`）から行ってください
 - 自動更新 JSON の `assets.*.sha256` を検証してください
-- APT / DNF は公開鍵（`https://suzumemcp.dttjp.com/apt/gpg.key`, `https://suzumemcp.dttjp.com/rpm/gpg.key`）で署名検証を有効にしてください
+- APT / DNF はパッケージリポジトリの公開鍵で署名検証を有効にしてください。パッケージリポジトリと公開鍵は **準備中（未公開）** です — 公開後に、この項目へ具体的な鍵の取得先を追記します

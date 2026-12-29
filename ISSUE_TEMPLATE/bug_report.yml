@@ -1,87 +1,90 @@
-name: "🐛 バグ報告 / Bug Report"
-description: "不具合・クラッシュ・誤動作を報告する"
+name: "🐛 Bug Report / バグ報告"
+description: "Report a bug, crash, or unexpected behavior / 不具合・クラッシュ・誤動作を報告する"
 title: "[Bug]: "
-labels: ["bug", "triage"]
+labels: ["bug", "status: triage"]
 body:
   - type: markdown
     attributes:
       value: |
+        Thanks for reporting a bug! Please include reproduction steps, environment, and version.
+        **Security vulnerabilities: do not report them here.** Follow [SECURITY.md](https://github.com/SuzumeMCP/.github/blob/main/SECURITY.md) and report privately via GitHub Private Vulnerability Reporting.
+
         バグ報告ありがとうございます。再現手順・環境・バージョンをできるだけ具体的に記入してください。
         **セキュリティ脆弱性はここではなく [SECURITY.md](https://github.com/SuzumeMCP/.github/blob/main/SECURITY.md) の手順で非公開報告してください。**
   - type: checkboxes
     id: preflight
     attributes:
-      label: 事前確認
+      label: "Pre-flight checks / 事前確認"
       options:
-        - label: 同じ内容の Issue が既にないか検索しました
+        - label: "I searched existing Issues and found no duplicate. / 同じ内容の Issue が既にないか検索しました"
           required: true
-        - label: 最新のリリース（Stable / PreRelease）で再現することを確認しました
+        - label: "I confirmed this reproduces on the latest release (Stable / PreRelease). / 最新のリリース（Stable / PreRelease）で再現することを確認しました"
           required: false
   - type: dropdown
     id: component
     attributes:
-      label: コンポーネント
-      description: 問題が見つかったリポジトリ・配布物を選んでください
+      label: "Component / コンポーネント"
+      description: "Repository or distribution where you found the problem / 問題が見つかったリポジトリ・配布物を選んでください"
       options:
-        - core
-        - web
-        - plugins
-        - suzumemcp (統合リリース・パッケージング)
-        - suzumemcp.github.io (LP・ドキュメント・更新 JSON)
-        - apt (APT リポジトリ)
-        - rpm (DNF/RPM リポジトリ)
-        - .github (テンプレート・Org 設定)
-        - その他 / Other
+        - "core"
+        - "web"
+        - "plugins"
+        - "suzumemcp (integrated release / packaging)"
+        - "suzumemcp.github.io (landing page, docs, update JSON)"
+        - "apt (APT repository)"
+        - "rpm (DNF/RPM repository)"
+        - ".github (templates, org settings)"
+        - "Other / その他"
     validations:
       required: true
   - type: dropdown
     id: channel
     attributes:
-      label: リリースチャンネル
+      label: "Release channel / リリースチャンネル"
       options:
-        - Stable
-        - PreRelease
-        - Alpha / Nightly
-        - ソースからビルド / Built from source
+        - "Stable"
+        - "PreRelease"
+        - "Alpha / Nightly"
+        - "Built from source / ソースからビルド"
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: バージョン
-      description: "例: 1.0.0 (Stable) / 1.1.0-rc.1 (PreRelease) / 1.1.0-alpha.1 (Alpha)"
+      label: "Version / バージョン"
+      description: "e.g. 1.0.0 (Stable) / 1.1.0-rc.1 (PreRelease) / 1.1.0-alpha.1 (Alpha)"
       placeholder: "1.0.0"
     validations:
       required: true
   - type: dropdown
     id: os
     attributes:
-      label: OS / アーキテクチャ
+      label: "OS / Architecture / OS・アーキテクチャ"
       options:
-        - Linux (amd64)
-        - Linux (arm64)
-        - Windows (amd64)
-        - Android
-        - その他 / Other
+        - "Linux (amd64)"
+        - "Linux (arm64)"
+        - "Windows (amd64)"
+        - "Android"
+        - "Other / その他"
     validations:
       required: true
   - type: textarea
     id: what-happened
     attributes:
-      label: 発生したこと
-      description: 実際に起きたことを記入してください
+      label: "What happened? / 発生したこと"
+      description: "Describe what actually happened. / 実際に起きたことを記入してください"
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: 期待する動作
+      label: "Expected behavior / 期待する動作"
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: 再現手順
+      label: "Steps to reproduce / 再現手順"
       value: |
         1.
         2.
@@ -91,14 +94,8 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: ログ・スクリーンショット
-      description: 個人情報・トークン・秘密鍵などは必ず伏せてください。
+      label: "Logs / screenshots / related Issues or PRs / ログ・スクリーンショット・関連 Issue/PR"
+      description: "Please redact personal information, tokens, and private keys. / 個人情報・トークン・秘密鍵などは必ず伏せてください。"
       render: shell
-    validations:
-      required: false
-  - type: input
-    id: extra
-    attributes:
-      label: 補足（関連 Issue・PR など）
     validations:
       required: false

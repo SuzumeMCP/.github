@@ -1,6 +1,54 @@
+<!--
+This file applies to every repository in the SuzumeMCP organization.
+English is shown first, followed by Japanese.
+-->
+
 # Support
 
+Where to find help with SuzumeMCP.
+
+> 🚧 **SuzumeMCP is self-hosted only.** There is no official cloud, hosted, or SaaS edition, and there is no official hosted support service. Support is provided on a volunteer, best-effort basis through the channels below.
+
+## Start here
+
+| What you need | Where to go |
+| :--- | :--- |
+| Project overview & repository list | [SuzumeMCP Organization](https://github.com/SuzumeMCP) |
+| Official site & documentation | <https://suzumemcp.dttjp.com> |
+| Architecture spec | [`suzumemcp/docs/architecture.md`](https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md) |
+| Integrated releases (Stable / PreRelease) | [Releases](https://github.com/SuzumeMCP/suzumemcp/releases) |
+| Plugin list | [SuzumeMCP/plugins](https://github.com/SuzumeMCP/plugins) |
+| APT / DNF usage | [SuzumeMCP/apt](https://github.com/SuzumeMCP/apt) · [SuzumeMCP/rpm](https://github.com/SuzumeMCP/rpm) |
+| Auto-update JSON | `https://suzumemcp.dttjp.com/update/stable.json` · `https://suzumemcp.dttjp.com/update/prerelease.json` |
+
+## Support by request type
+
+| Request | Channel |
+| :--- | :--- |
+| Bug report | Open an Issue with the **Bug Report** template in the relevant repository |
+| Feature request | Open an Issue with the **Feature Request** template in the relevant repository |
+| Plugin request / registration | Open an Issue with the **Plugin Request** template in the [`plugins`](https://github.com/SuzumeMCP/plugins/issues/new/choose) repository |
+| Security vulnerability | Do not use Issues — report privately following [SECURITY.md](SECURITY.md) |
+| Code of Conduct violation | Report privately following [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
+| Contribution questions | See [CONTRIBUTING.md](CONTRIBUTING.md) |
+
+There is no support email address. Please use GitHub Issues (for bugs, features, and plugins) and GitHub Private Vulnerability Reporting / Security Advisories (for security and conduct reports).
+
+## About release channels
+
+- **Stable**: official release with all components aligned (normal Releases on `SuzumeMCP/suzumemcp`)
+- **PreRelease**: integrated preview builds (Pre-releases on `SuzumeMCP/suzumemcp`)
+- **Alpha / Nightly**: experimental builds of a single component (Releases of individual repositories; manual download only)
+
+Support is volunteer-based (best effort). We cannot promise a quick reply.
+
+---
+
+# サポート（日本語）
+
 SuzumeMCP のサポート窓口をまとめています。
+
+> 🚧 **SuzumeMCP はセルフホスト専用です。** 公式のクラウド版・ホスト版・SaaS 版や、公式のホスト型サポート窓口はありません。サポートは下の窓口を通じて、ボランティアベース（ベストエフォート）で行っています。
 
 ## まず見るもの
 
@@ -20,9 +68,12 @@ SuzumeMCP のサポート窓口をまとめています。
 | :--- | :--- |
 | バグ報告 | 該当リポジトリで **Bug Report** テンプレートから Issue を作成 |
 | 機能要望 | 該当リポジトリで **Feature Request** テンプレートから Issue を作成 |
-| プラグインの要望・登録 | `plugins` リポジトリで **Plugin Request** テンプレートから Issue を作成 |
+| プラグインの要望・登録 | [`plugins`](https://github.com/SuzumeMCP/plugins/issues/new/choose) リポジトリで **Plugin Request** テンプレートから Issue を作成 |
 | セキュリティ脆弱性 | Issue ではなく [SECURITY.md](SECURITY.md) の手順で非公開報告 |
 | 行動規範違反の報告 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) の手順で非公開報告 |
+| コントリビューションの質問 | [CONTRIBUTING.md](CONTRIBUTING.md) を参照 |
+
+サポート用のメールアドレスはありません。バグ・要望・プラグインは GitHub の Issue、セキュリティ・行動規範は GitHub の非公開脆弱性報告（Private Vulnerability Reporting）／Security Advisories を使ってください。
 
 ## リリースチャンネルについて
 

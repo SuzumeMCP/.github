@@ -1,61 +1,67 @@
-## 概要
+<!--
+Thanks for your contribution! Please fill in this template in English or Japanese.
+コントリビューションありがとうございます！英語または日本語で記入してください。
+-->
 
-<!-- この PR で何を解決・変更するのかを 1〜3 行で -->
+## Summary / 概要
+
+<!-- 1–3 lines: what this PR solves or changes / この PR で何を解決・変更するのかを 1〜3 行で -->
 
 -
 
-## 関連 Issue
+## Related Issues / 関連 Issue
 
-<!-- 例: Closes #123 / Refs #456 -->
+<!-- e.g. Closes #123 / Refs #456 / 例: Closes #123 / Refs #456 -->
 
 - Closes #
 
-## 変更内容
+## What changed / 変更内容
 
-<!-- 変更点を箇条書きで -->
+<!-- Bullet points / 変更点を箇条書きで -->
 
 -
 
-## 影響するコンポーネント・リリース階層
+## Affected components & release tier / 影響するコンポーネント・リリース階層
 
-<!-- 該当するものに [x] -->
+<!-- Tick what applies: [x] / 該当するものに [x] -->
 
-- 対象コンポーネント:
+- Target component / 対象コンポーネント:
   - [ ] `core`
   - [ ] `web`
   - [ ] `plugins`
-  - [ ] `suzumemcp`（統合リリース・パッケージング）
-  - [ ] `suzumemcp.github.io`（LP・ドキュメント・更新 JSON）
-  - [ ] `apt` / `rpm`（パッケージ配布）
-  - [ ] `.github`（テンプレート・Org 設定）
-- 想定リリース階層:
+  - [ ] `suzumemcp` (integrated release / packaging)
+  - [ ] `suzumemcp.github.io` (landing page, docs, update JSON)
+  - [ ] `apt` / `rpm` (package distribution)
+  - [ ] `.github` (templates, org settings)
+- Expected release tier / 想定リリース階層:
   - [ ] Alpha / Nightly
   - [ ] PreRelease
   - [ ] Stable
-  - [ ] 該当なし（ドキュメント・CI のみ）
+  - [ ] N/A (docs / CI only) / 該当なし（ドキュメント・CI のみ）
 
-## 動作確認
+## Testing / 動作確認
 
-<!-- 実施した確認・テスト、再現手順と結果 -->
+<!-- Checks and tests you ran, with steps and results / 実施した確認・テスト、再現手順と結果 -->
 
-- [ ] ローカルでビルド・テストが通る
-- [ ] 関連するドキュメント（README / `suzumemcp/docs/architecture.md` / `suzumemcp/api/`）を更新した
-- [ ] 破壊的変更がある場合は、その内容と移行手順を下に記載した
+- [ ] Local build and tests pass / ローカルでビルド・テストが通る
+- [ ] Related docs are updated (`README` / `suzumemcp/docs/architecture.md` / `suzumemcp/api/`) / 関連するドキュメントを更新した
+- [ ] Breaking changes are described below with migration steps / 破壊的変更がある場合は、その内容と移行手順を下に記載した
 
-## 破壊的変更
+## Breaking changes / 破壊的変更
 
-<!-- なければ「なし」 -->
+<!-- "None" if none / なければ「なし」 -->
 
-なし
+None / なし
 
-## スクリーンショット・補足
+## Screenshots / Notes / スクリーンショット・補足
 
-<!-- UI 変更がある場合はスクリーンショットを添付 -->
+<!-- Attach screenshots for UI changes / UI 変更がある場合はスクリーンショットを添付 -->
 
-## チェックリスト
+## Checklist / チェックリスト
 
-- [ ] 既存の Issue を確認し、重複していない
-- [ ] 変更はこの PR の目的に限定されている
-- [ ] シークレット・トークン・個人情報を含んでいない
-- [ ] [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) に従っている
-- [ ] MIT ライセンス（Copyright 2026 SuzumeMCP Contributors）での貢献に同意する
+- [ ] I checked existing Issues and this is not a duplicate. / 既存の Issue を確認し、重複していない
+- [ ] Changes are limited to the purpose of this PR. / 変更はこの PR の目的に限定されている
+- [ ] No secrets, tokens, or personal information are included. / シークレット・トークン・個人情報を含んでいない
+- [ ] I have read and follow [CONTRIBUTING.md](https://github.com/SuzumeMCP/.github/blob/main/CONTRIBUTING.md). / [CONTRIBUTING.md](https://github.com/SuzumeMCP/.github/blob/main/CONTRIBUTING.md) に従っている
+- [ ] **Every commit is signed off under the Developer Certificate of Origin (DCO 1.1):** each commit has a `Signed-off-by:` line (e.g. added with `git commit -s`) that matches my commit identity. / **すべてのコミットに Developer Certificate of Origin（DCO 1.1）の署名がある:** 各コミットに `Signed-off-by:` 行（`git commit -s` で付与）があり、コミットの作成者情報と一致している
+- [ ] I agree that my contribution is licensed under the **Apache License 2.0** (Copyright 2026 SuzumeMCP Contributors). / 投稿した内容が **Apache License 2.0**（Copyright 2026 SuzumeMCP Contributors）の下で公開されることに同意する

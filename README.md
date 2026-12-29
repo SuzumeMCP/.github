@@ -3,34 +3,58 @@
 </p>
 
 <h1 align="center">SuzumeMCP</h1>
-<p align="center"><b>🐦 SuzumeMCP/.github — Organization プロフィール＆全リポジトリ共通のコミュニティファイル</b></p>
+<p align="center"><b>🐦 SuzumeMCP/.github — Organization profile &amp; community health files shared by every repository</b></p>
 
 <p align="center">
-  <a href="https://suzumemcp.dttjp.com">🌐 公式サイト</a> ・
+  <a href="https://suzumemcp.dttjp.com">🌐 Official site</a> ・
   <a href="https://github.com/SuzumeMCP">♡ GitHub Organization</a> ・
   <a href="https://github.com/SuzumeMCP/suzumemcp/releases">🎁 Releases</a> ・
   <a href="https://github.com/SuzumeMCP/plugins">🧸 Plugins</a>
 </p>
 
-> 🐦 このリポジトリは **SuzumeMCP Organization のプロフィールと全リポジトリ共通のコミュニティファイル** を管理します。GitHub の仕様により、Organization のトップに表示される `profile/README.md` と、配下リポジトリで既定として使われる Issue / PR テンプレート・行動規範などがここに置かれます。
+<p align="center">
+  <b>English</b> ・ <a href="README.ja.md">日本語</a>
+</p>
 
-## 🗂️ 構成
+> 🐦 This repository manages the **SuzumeMCP Organization profile and the community health files shared by all repositories**. By GitHub's design, `profile/README.md` is displayed on the [SuzumeMCP Organization](https://github.com/SuzumeMCP) top page, and the files at the repository root (Issue / PR templates, Code of Conduct, etc.) become the defaults for every repository in the Organization.
 
-| パス | 役割 |
+> 🚧 **SuzumeMCP is self-hosted only.** There is NO official cloud, hosted, or SaaS edition. See the "Self-hosted only" section below and [NOTICE](NOTICE) for the trademark terms.
+
+## 🗂️ Contents
+
+| Path | Role |
 | :--- | :--- |
-| `profile/README.md` | Organization トップに表示されるプロフィール（日本語 / English） |
-| `.github/ISSUE_TEMPLATE/bug_report.yml` | バグ報告フォーム |
-| `.github/ISSUE_TEMPLATE/feature_request.yml` | 機能要望フォーム |
-| `.github/ISSUE_TEMPLATE/plugin_request.yml` | プラグイン要望・登録リクエストフォーム |
-| `.github/ISSUE_TEMPLATE/config.yml` | Issue 作成画面の案内リンク設定 |
-| `.github/PULL_REQUEST_TEMPLATE.md` | 既定の PR テンプレート |
-| `CONTRIBUTING.md` | コントリビューションガイド |
-| `SECURITY.md` | セキュリティポリシー |
-| `CODE_OF_CONDUCT.md` | 行動規範（Contributor Covenant 2.1） |
-| `SUPPORT.md` | サポート・問い合わせ窓口 |
+| [`profile/README.md`](profile/README.md) | Organization profile shown on the [SuzumeMCP](https://github.com/SuzumeMCP) top page (English / 日本語) |
+| [`LICENSE`](LICENSE) | Apache License 2.0 (verbatim official English text) |
+| [`NOTICE`](NOTICE) | Copyright notice, and the Apache 2.0 §6 trademark / no-unauthorized-hosted-service notice |
+| [`README.md`](README.md) | This file (English) |
+| [`README.ja.md`](README.ja.md) | Japanese README (日本語) |
+| [`SECURITY.md`](SECURITY.md) | Security policy — report vulnerabilities privately via GitHub Private Vulnerability Reporting |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contribution guide, including the Developer Certificate of Origin (DCO) sign-off requirement |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | Code of Conduct (Contributor Covenant v2.1) |
+| [`SUPPORT.md`](SUPPORT.md) | Where to get support and ask questions |
+| [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) | Default Pull Request template (includes the DCO sign-off checklist) |
+| [`ISSUE_TEMPLATE/bug_report.yml`](ISSUE_TEMPLATE/bug_report.yml) | Bug report form |
+| [`ISSUE_TEMPLATE/feature_request.yml`](ISSUE_TEMPLATE/feature_request.yml) | Feature request form |
+| [`ISSUE_TEMPLATE/plugin_request.yml`](ISSUE_TEMPLATE/plugin_request.yml) | Plugin request / registry registration form |
+| [`ISSUE_TEMPLATE/config.yml`](ISSUE_TEMPLATE/config.yml) | Contact links shown on the new-issue screen |
+| `assets/suzumemcp-banner.png` | Organization banner (used at the top of READMEs) |
+| `assets/suzumemcp-icon-512.png`, `assets/suzumemcp-icon.svg` | Sparrow icons |
 
-> ⚠️ **注意**: GitHub が Org 全体の既定として読み込むのは、リポジトリ **ルート直下** の `ISSUE_TEMPLATE/`、`PULL_REQUEST_TEMPLATE.md`、`CONTRIBUTING.md`、`SECURITY.md`、`CODE_OF_CONDUCT.md`、`SUPPORT.md` です。`.github/` フォルダの中に二重にネストしないよう配置しています。
+> ⚠️ **Note**: GitHub reads the Organization-wide defaults from the **repository root**: `ISSUE_TEMPLATE/`, `PULL_REQUEST_TEMPLATE.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md` and `SUPPORT.md`. They are placed at the root on purpose — do not move them into a nested `.github/` folder.
 
-## 🤝 変更について
+## 🐤 Self-hosted only
 
-テンプレートや方針の変更は Pull Request で行ってください。ライセンスは MIT（Copyright 2026 SuzumeMCP Contributors）です。
+SuzumeMCP is **self-hosted software**. There is **no official cloud, hosted, or managed SaaS edition** of SuzumeMCP, and the SuzumeMCP Organization does not operate or endorse any third-party hosted service that uses the SuzumeMCP name.
+
+- ✅ Running SuzumeMCP on your own servers, modifying it, embedding it in your own products, or offering it to your own customers or employees is welcome under the Apache License 2.0 — including use by reputable companies.
+- ⚠️ If you run a service based on SuzumeMCP, do not present it as an official SuzumeMCP service or imply endorsement, partnership, or affiliation.
+- 🚫 Under **Apache License 2.0 Section 6**, the "SuzumeMCP" name, wordmark, and logos may not be used in the name, domain, or branding of a hosted service, or in claims of official endorsement / affiliation, without prior written permission. See [NOTICE](NOTICE).
+
+## 🤝 Contributing
+
+Please make changes to templates and policies through a Pull Request. Contributions are accepted under the **Apache License 2.0** (Copyright 2026 SuzumeMCP Contributors) with a DCO sign-off — see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 📜 License
+
+**Apache License 2.0** — Copyright 2026 SuzumeMCP Contributors. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

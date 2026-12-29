@@ -1,28 +1,146 @@
+<!--
+This guide applies to every repository in the SuzumeMCP organization.
+English is shown first, followed by Japanese.
+-->
+
 # Contributing to SuzumeMCP
 
-SuzumeMCP へのコントリビューションを歓迎します。このガイドは Organization 配下の全リポジトリに共通して適用されます。
+Thank you for your interest in contributing to SuzumeMCP! This guide applies to every repository in the SuzumeMCP Organization.
+
+## Before you start
+
+- All repositories are **public** and licensed under the **Apache License 2.0** (Copyright 2026 SuzumeMCP Contributors). See [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
+- All contributions must follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+- **Do not report security vulnerabilities in Issues.** Follow [SECURITY.md](SECURITY.md) and report them privately via GitHub Private Vulnerability Reporting.
+- For questions and support, see [SUPPORT.md](SUPPORT.md).
+- SuzumeMCP is **self-hosted only** — there is no official cloud or SaaS edition. Please do not present your fork or service as an official SuzumeMCP offering (see [`NOTICE`](NOTICE)).
+
+## Development flow
+
+1. Search existing Issues, and if there is none, open one from a template:
+   - Bug: **Bug Report** / Feature: **Feature Request** / Plugin: **Plugin Request**
+2. Create a branch from `main`:
+   - Examples: `feat/<short-description>`, `fix/<short-description>`, `docs/<short-description>`
+3. Open a Pull Request using the [Pull Request template](PULL_REQUEST_TEMPLATE.md)
+4. After review and CI pass, a maintainer merges it (merging is done by maintainers)
+
+## Repositories and responsibilities
+
+| Repository | Responsibility |
+| :--- | :--- |
+| `.github` | Organization profile (`profile/README.md`) and shared Issue / PR templates and policy documents |
+| `suzumemcp` | Umbrella repo: overview, architecture spec (`docs/architecture.md`), API single source of truth (`api/`), integrated releases (Stable / PreRelease) |
+| `core` | Core engine and shared protocol implementation (Go planned) |
+| `web` | WebUI client |
+| `plugins` | Plugin registry (`registry.json`) and index |
+| `suzumemcp.github.io` | Landing page, docs site, auto-update JSON (`/update/*.json`), GitHub Pages |
+| `apt` | APT metadata and public key for Debian / Ubuntu (`gh-pages` branch) |
+| `rpm` | DNF/RPM metadata and public key for Fedora / RHEL (`gh-pages` branch) |
+
+## Release tier rules
+
+Be mindful of which release tier your change lands in:
+
+1. **Stable** — normal Releases on `SuzumeMCP/suzumemcp` (e.g. `v1.0.0`). An official release with all components aligned.
+2. **PreRelease** — Pre-releases on `SuzumeMCP/suzumemcp` (e.g. `v1.1.0-rc.1`). Integrated preview builds.
+3. **Alpha / Nightly** — Releases of individual repositories (`core`, `web`, etc.; e.g. `v1.1.0-alpha.1`). Not distributed to auto-update or package repositories.
+
+## Commit and PR conventions
+
+- Keep changes small and focused on one purpose.
+- Write commit messages and PR titles in concise English or Japanese that say what changed.
+- Add tests or verification steps for behavior changes.
+- For changes that affect the spec, update `suzumemcp/docs/architecture.md` and `suzumemcp/api/` (the API single source of truth) together.
+- Do not commit secrets, tokens, or personal information.
+- Do not commit build artifacts or binaries — attach them to Releases instead.
+
+## Developer Certificate of Origin (DCO 1.1) — required
+
+Every commit in a Pull Request must be signed off under the **Developer Certificate of Origin (DCO) version 1.1**. The sign-off is a line in the commit message trailer:
+
+```
+Signed-off-by: Your Name <you@example.com>
+```
+
+- Add it automatically with `git commit -s` (or `git commit --signoff`).
+- The name and email must identify the person who made the contribution, and the `Signed-off-by:` line should match your commit author identity.
+- If you forgot the sign-off on existing commits, fix them with `git commit --amend -s` (last commit) or `git rebase --signoff HEAD~<n>` (several commits), then force-push your branch.
+- Pull Requests without a sign-off on every commit cannot be merged.
+- The PR checklist in [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md) asks you to confirm your DCO sign-off and your agreement to the Apache License 2.0.
+
+### Developer Certificate of Origin 1.1 (verbatim)
+
+```
+Developer Certificate of Origin
+Version 1.1
+
+Copyright (C) 2004, 2006 The Linux Foundation and its contributors.
+
+Everyone is permitted to copy and distribute verbatim copies of this
+license document, but changing it is not allowed.
+
+
+Developer's Certificate of Origin 1.1
+
+By making a contribution to this project, I certify that:
+
+(a) The contribution was created in whole or in part by me and I
+    have the right to submit it under the open source license
+    indicated in the file; or
+
+(b) The contribution is based upon previous work that, to the best
+    of my knowledge, is covered under an appropriate open source
+    license and I have the right under that license to submit that
+    work with modifications, whether created in whole or in part
+    by me, under the same open source license (unless I am
+    permitted to submit under a different license), as indicated
+    in the file; or
+
+(c) The contribution was provided directly to me by some other
+    person who certified (a), (b) or (c) and I have not modified
+    it.
+
+(d) I understand and agree that this project and the contribution
+    are public and that a record of the contribution (including all
+    personal information I submit with it, including my sign-off) is
+    maintained indefinitely and may be redistributed consistent with
+    this project or the open source license(s) involved.
+```
+
+Source: <https://developercertificate.org/>
+
+## How your contribution is licensed
+
+By submitting a contribution, you agree that it is licensed under the **Apache License 2.0** (Copyright 2026 SuzumeMCP Contributors). As stated in Section 5 of the License, unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in the Work by you shall be under the terms and conditions of the Apache License, Version 2.0, without any additional terms or conditions.
+
+---
+
+# コントリビューションガイド（日本語）
+
+SuzumeMCP へのコントリビューションありがとうございます！このガイドは SuzumeMCP Organization 配下の全リポジトリに共通して適用されます。
 
 ## はじめに
 
-- すべてのリポジトリは **Public**、ライセンスは **MIT**（Copyright 2026 SuzumeMCP Contributors）です。
-- 行動規範は [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) に従ってください。
-- セキュリティ脆弱性は Issue に書かず、[SECURITY.md](SECURITY.md) の手順で非公開報告してください。
+- すべてのリポジトリは **Public**、ライセンスは **Apache License 2.0**（Copyright 2026 SuzumeMCP Contributors）です。[`LICENSE`](LICENSE) と [`NOTICE`](NOTICE) を参照してください。
+- コントリビューションは [行動規範（CODE_OF_CONDUCT.md）](CODE_OF_CONDUCT.md) に従ってください。
+- **セキュリティ脆弱性は Issue に書かないでください。** [SECURITY.md](SECURITY.md) の手順で、GitHub の非公開脆弱性報告（Private Vulnerability Reporting）から報告してください。
 - 質問・サポートは [SUPPORT.md](SUPPORT.md) を参照してください。
+- SuzumeMCP は **セルフホスト専用** です — 公式のクラウド版・SaaS 版はありません。フォークやサービスを公式の SuzumeMCP であるかのように表示しないでください（[`NOTICE`](NOTICE) 参照）。
 
 ## 開発の流れ
 
 1. 既存の Issue を検索し、無ければテンプレートから起票する
    - バグ: **Bug Report** / 機能: **Feature Request** / プラグイン: **Plugin Request**
-2. 変更は `main` から切ったブランチで作業する
+2. `main` から切ったブランチで作業する
    - 例: `feat/<短い説明>`, `fix/<短い説明>`, `docs/<短い説明>`
-3. Pull Request をテンプレートに沿って作成する
+3. [Pull Request テンプレート](PULL_REQUEST_TEMPLATE.md) に沿って Pull Request を作成する
 4. レビュー・CI を通過後、メンテナーがマージする（マージはメンテナーが行います）
 
 ## リポジトリと責務
 
 | リポジトリ | 責務 |
 | :--- | :--- |
-| `.github` | Org プロフィール（`profile/README.md`）と共通 Issue/PR テンプレート・方針文書 |
+| `.github` | Org プロフィール（`profile/README.md`）と共通の Issue / PR テンプレート・方針文書 |
 | `suzumemcp` | 統括・総合案内・アーキテクチャ仕様（`docs/architecture.md`）・API の Single Source of Truth（`api/`）・統合リリース（Stable / PreRelease） |
 | `core` | コアエンジン・共通プロトコル実装（予定: Go） |
 | `web` | WebUI クライアント |
@@ -42,12 +160,35 @@ SuzumeMCP へのコントリビューションを歓迎します。このガイ�
 ## コミット・PR の作法
 
 - 変更は目的ごとに小さく分ける
-- コミットメッセージ・PR タイトルは何をしたかが分かる簡潔な日本語または英語で
+- コミットメッセージ・PR タイトルは、何をしたかが分かる簡潔な英語または日本語で
 - 動作変更にはテスト・確認手順を添える
 - 仕様に関わる変更は `suzumemcp/docs/architecture.md` と `suzumemcp/api/`（API の Single Source of Truth）を同時に更新する
 - シークレット・トークン・個人情報をコミットしない
 - 生成物・バイナリはコミットせず、Releases に添付する
 
+## Developer Certificate of Origin（DCO 1.1）への同意 — 必須
+
+Pull Request 内の **すべてのコミット** に、**Developer Certificate of Origin（DCO）バージョン 1.1** に基づく署名（サインオフ）が必要です。コミットメッセージの末尾（トレーラー）に次の行を追加します。
+
+```
+Signed-off-by: Your Name <you@example.com>
+```
+
+- `git commit -s`（または `git commit --signoff`）で自動的に付与できます。
+- 名前とメールアドレスは貢献した本人を示すもので、`Signed-off-by:` はコミットの作成者情報と一致させてください。
+- 既存コミットに署名を付け忘れた場合は、`git commit --amend -s`（直前のコミット）や `git rebase --signoff HEAD~<n>`（複数コミット）で付け直し、ブランチを force-push してください。
+- すべてのコミットに署名がない Pull Request はマージできません。
+- [PULL_REQUEST_TEMPLATE.md](PULL_REQUEST_TEMPLATE.md) のチェックリストで、DCO 署名と Apache License 2.0 への同意を確認します。
+
+DCO 1.1 の全文は上の英語セクション（"Developer Certificate of Origin 1.1 (verbatim)"）を参照してください。要約すると、次のことを証明するものです:
+
+- (a) 貢献は自分が作成した（全部または一部）か、ファイルに示されたオープンソースライセンスで提出する権利がある
+- (b) 既存のオープンソースの成果物に基づく場合は、適切なライセンスの下でその変更を提出する権利がある
+- (c) 他人から提供された場合は、(a)〜(c) を証明した人から受け取り、自分で変更していない
+- (d) このプロジェクトと貢献は公開され、自分の署名を含む貢献の記録が保持・再配布されることに同意する
+
+原文: <https://developercertificate.org/>
+
 ## 投稿した内容の扱い
 
-コントリビューションは MIT ライセンス（Copyright 2026 SuzumeMCP Contributors）の下で公開されることに同意したものとみなします。
+コントリビューションを投稿した時点で、その内容が **Apache License 2.0**（Copyright 2026 SuzumeMCP Contributors）の下で公開されることに同意したものとみなします。ライセンス第5条のとおり、明示的に別の定めをしない限り、あなたがこの作品に含めるために意図的に提出した貢献は、追加の条件なしに Apache License 2.0 の条件の下で提供されます。
