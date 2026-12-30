@@ -1,0 +1,66 @@
+name: "🧩 Node Request / Node 要望"
+description: "Request a Node, or register an existing Node in the registry / Node の作成要望、または既存 Node の registry 登録リクエスト"
+title: "[Node]: "
+labels: ["status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use this form for Node-related requests.
+        Official Nodes live in `SuzumeMCP/node-<name>` repositories; community Nodes can be any public repository and are registered in `registry.json` of [`nodes`](https://github.com/SuzumeMCP/nodes).
+
+        Node に関するリクエストはこのフォームから送ってください。
+        公式 Node は `SuzumeMCP/node-<name>` リポジトリ、コミュニティ Node は任意の公開リポジトリを [`nodes`](https://github.com/SuzumeMCP/nodes) の `registry.json` に登録する運用です。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "Request type / リクエスト種別"
+      options:
+        - "Request (I want a Node like this) / 要望（こんな Node がほしい）"
+        - "Community (register an existing Node in the registry) / コミュニティ（既存 Node を registry に登録したい）"
+        - "Official (propose it as an official Node) / 公式（公式 Node として提案）"
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: "Node name / Node 名"
+      placeholder: "e.g. discord-bridge / 例: discord-bridge"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Summary / 概要"
+      description: "What does the Node do? What problem does it solve? / 何をする Node か、解決したいことを説明してください"
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: "Repository URL (for Community) / リポジトリ URL（Community の場合）"
+      placeholder: "https://github.com/owner/repo"
+    validations:
+      required: false
+  - type: input
+    id: language
+    attributes:
+      label: "Implementation language (if known) / 実装言語（わかれば）"
+      placeholder: "e.g. Go, TypeScript, Python / 例: Go, TypeScript, Python"
+    validations:
+      required: false
+  - type: textarea
+    id: usecase
+    attributes:
+      label: "Use case / 想定ユースケース"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Checks / 確認事項"
+      options:
+        - label: "I checked that a similar Node is not already in the registry. / 同種の Node が既に registry にないか確認しました"
+          required: true
+        - label: "(Community) The repository is public and distributed under an OSI-approved open-source license such as Apache-2.0. / （Community の場合）公開リポジトリであり、Apache-2.0 などの OSI 承認オープンソースライセンスで配布されています"
+          required: false

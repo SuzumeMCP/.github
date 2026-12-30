@@ -18,7 +18,7 @@ Thank you for your interest in contributing to SuzumeMCP! This guide applies to 
 ## Development flow
 
 1. Search existing Issues, and if there is none, open one from a template:
-   - Bug: **Bug Report** / Feature: **Feature Request** / Plugin: **Plugin Request**
+   - Bug: **Bug Report** / Feature: **Feature Request** / Node: **Node Request**
 2. Create a branch from `main`:
    - Examples: `feat/<short-description>`, `fix/<short-description>`, `docs/<short-description>`
 3. Open a Pull Request using the [Pull Request template](PULL_REQUEST_TEMPLATE.md)
@@ -28,11 +28,14 @@ Thank you for your interest in contributing to SuzumeMCP! This guide applies to 
 
 | Repository | Responsibility |
 | :--- | :--- |
-| `.github` | Organization profile (`profile/README.md`) and shared Issue / PR templates and policy documents |
+| `.github` | Organization profile (`profile/README.md`), shared Issue / PR templates and policy documents, and organization conventions (`docs/`) |
 | `suzumemcp` | Umbrella repo: overview, architecture spec (`docs/architecture.md`), API single source of truth (`api/`), integrated releases (Stable / PreRelease) |
-| `core` | Core engine and shared protocol implementation (Go planned) |
-| `web` | WebUI client |
-| `plugins` | Plugin registry (`registry.json`) and index |
+| `server` | SuzumeMCP Server — Go engine, four Profiles (MCP / Admin / API / Board), and authoritative specifications in `docs/` |
+| `suzume-node-protocol` | Official Suzume Node Protocol specification and machine-readable schema bundle (`v0.2.0`) |
+| `nodes` | Catalog registry of official and community Nodes (`registry.json`) |
+| `consoles` | Catalog of the administrative consoles — `console-web` and `console-cli` |
+| `console-web` | Administrator WebUI / PWA (Admin Profile) |
+| `console-cli` | `suzumectl` — GUI-free administrator CLI with cross-OS builds |
 | `suzumemcp.github.io` | Landing page, docs site, auto-update JSON (`/update/*.json`), GitHub Pages |
 | `apt` | APT metadata and public key for Debian / Ubuntu (`gh-pages` branch) |
 | `rpm` | DNF/RPM metadata and public key for Fedora / RHEL (`gh-pages` branch) |
@@ -43,14 +46,14 @@ Be mindful of which release tier your change lands in:
 
 1. **Stable** — normal Releases on `SuzumeMCP/suzumemcp` (e.g. `v1.0.0`). An official release with all components aligned.
 2. **PreRelease** — Pre-releases on `SuzumeMCP/suzumemcp` (e.g. `v1.1.0-rc.1`). Integrated preview builds.
-3. **Alpha / Nightly** — Releases of individual repositories (`core`, `web`, etc.; e.g. `v1.1.0-alpha.1`). Not distributed to auto-update or package repositories.
+3. **Alpha / Nightly** — Releases of individual repositories (`server`, `console-web`, etc.; e.g. `v1.1.0-alpha.1`). Not distributed to auto-update or package repositories.
 
 ## Commit and PR conventions
 
 - Keep changes small and focused on one purpose.
 - Write commit messages and PR titles in concise English or Japanese that say what changed.
 - Add tests or verification steps for behavior changes.
-- For changes that affect the spec, update `suzumemcp/docs/architecture.md` and `suzumemcp/api/` (the API single source of truth) together.
+- For changes that affect the spec, update `server/docs/` (authoritative), `suzumemcp/docs/architecture.md`, and `suzumemcp/api/` (the API single source of truth) together.
 - Do not commit secrets, tokens, or personal information.
 - Do not commit build artifacts or binaries — attach them to Releases instead.
 
@@ -130,7 +133,7 @@ SuzumeMCP へのコントリビューションありがとうございます！�
 ## 開発の流れ
 
 1. 既存の Issue を検索し、無ければテンプレートから起票する
-   - バグ: **Bug Report** / 機能: **Feature Request** / プラグイン: **Plugin Request**
+   - バグ: **Bug Report** / 機能: **Feature Request** / Node: **Node Request**
 2. `main` から切ったブランチで作業する
    - 例: `feat/<短い説明>`, `fix/<短い説明>`, `docs/<短い説明>`
 3. [Pull Request テンプレート](PULL_REQUEST_TEMPLATE.md) に沿って Pull Request を作成する
@@ -140,11 +143,14 @@ SuzumeMCP へのコントリビューションありがとうございます！�
 
 | リポジトリ | 責務 |
 | :--- | :--- |
-| `.github` | Org プロフィール（`profile/README.md`）と共通の Issue / PR テンプレート・方針文書 |
+| `.github` | Org プロフィール（`profile/README.md`）、共通の Issue / PR テンプレート・方針文書、`docs/` の共通規約 |
 | `suzumemcp` | 統括・総合案内・アーキテクチャ仕様（`docs/architecture.md`）・API の Single Source of Truth（`api/`）・統合リリース（Stable / PreRelease） |
-| `core` | コアエンジン・共通プロトコル実装（予定: Go） |
-| `web` | WebUI クライアント |
-| `plugins` | プラグインレジストリ（`registry.json`）と一覧 |
+| `server` | SuzumeMCP Server — Go 製エンジン、4 Profile（MCP / Admin / API / Board）、`docs/` の正本仕様 |
+| `suzume-node-protocol` | Suzume Node Protocol 公式仕様書・機械可読スキーマバンドル（`v0.2.0`） |
+| `nodes` | 公式＆コミュニティ Nodes のカタログレジストリ（`registry.json`） |
+| `consoles` | 管理コンソールのカタログ — `console-web` と `console-cli` |
+| `console-web` | 管理者 WebUI / PWA（Admin Profile） |
+| `console-cli` | `suzumectl` — GUI 依存ゼロの管理者 CLI、クロスコンパイルで全 OS 対応 |
 | `suzumemcp.github.io` | LP・ドキュメントサイト・自動更新 JSON（`/update/*.json`）・GitHub Pages |
 | `apt` | Debian/Ubuntu 向け APT メタデータと公開鍵（`gh-pages` ブランチ） |
 | `rpm` | Fedora/RHEL 向け DNF/RPM メタデータと公開鍵（`gh-pages` ブランチ） |
@@ -155,14 +161,14 @@ SuzumeMCP へのコントリビューションありがとうございます！�
 
 1. **Stable** — `SuzumeMCP/suzumemcp` の通常 Release（例 `v1.0.0`）。全コンポーネントの整合が取れた正式版
 2. **PreRelease** — `SuzumeMCP/suzumemcp` の Pre-release（例 `v1.1.0-rc.1`）。先行統合ビルド
-3. **Alpha / Nightly** — 各個別リポジトリ（`core` / `web` など）の Releases（例 `v1.1.0-alpha.1`）。自動更新やパッケージリポジトリには流しません
+3. **Alpha / Nightly** — 各個別リポジトリ（`server` / `console-web` など）の Releases（例 `v1.1.0-alpha.1`）。自動更新やパッケージリポジトリには流しません
 
 ## コミット・PR の作法
 
 - 変更は目的ごとに小さく分ける
 - コミットメッセージ・PR タイトルは、何をしたかが分かる簡潔な英語または日本語で
 - 動作変更にはテスト・確認手順を添える
-- 仕様に関わる変更は `suzumemcp/docs/architecture.md` と `suzumemcp/api/`（API の Single Source of Truth）を同時に更新する
+- 仕様に関わる変更は `server/docs/`（正本）・`suzumemcp/docs/architecture.md`・`suzumemcp/api/`（API の Single Source of Truth）を同時に更新する
 - シークレット・トークン・個人情報をコミットしない
 - 生成物・バイナリはコミットせず、Releases に添付する
 

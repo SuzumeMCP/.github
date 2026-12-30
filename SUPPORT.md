@@ -17,7 +17,7 @@ Where to find help with SuzumeMCP.
 | Official site & documentation | <https://suzumemcp.dttjp.com> |
 | Architecture spec | [`suzumemcp/docs/architecture.md`](https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md) |
 | Integrated releases (Stable / PreRelease) | [Releases](https://github.com/SuzumeMCP/suzumemcp/releases) |
-| Plugin list | [SuzumeMCP/plugins](https://github.com/SuzumeMCP/plugins) |
+| Node list | [SuzumeMCP/nodes](https://github.com/SuzumeMCP/nodes) |
 | APT / DNF usage | [SuzumeMCP/apt](https://github.com/SuzumeMCP/apt) · [SuzumeMCP/rpm](https://github.com/SuzumeMCP/rpm) |
 | Auto-update JSON | `https://suzumemcp.dttjp.com/update/stable.json` · `https://suzumemcp.dttjp.com/update/prerelease.json` |
 
@@ -27,12 +27,12 @@ Where to find help with SuzumeMCP.
 | :--- | :--- |
 | Bug report | Open an Issue with the **Bug Report** template in the relevant repository |
 | Feature request | Open an Issue with the **Feature Request** template in the relevant repository |
-| Plugin request / registration | Open an Issue with the **Plugin Request** template in the [`plugins`](https://github.com/SuzumeMCP/plugins/issues/new/choose) repository |
+| Node request / registration | Open an Issue with the **Node Request** template in the [`nodes`](https://github.com/SuzumeMCP/nodes/issues/new/choose) repository |
 | Security vulnerability | Do not use Issues — report privately following [SECURITY.md](SECURITY.md) |
 | Code of Conduct violation | Report privately following [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 | Contribution questions | See [CONTRIBUTING.md](CONTRIBUTING.md) |
 
-There is no support email address. Please use GitHub Issues (for bugs, features, and plugins) and GitHub Private Vulnerability Reporting / Security Advisories (for security and conduct reports).
+There is no support email address. Please use GitHub Issues (for bugs, features, and Nodes) and GitHub Private Vulnerability Reporting / Security Advisories (for security and conduct reports).
 
 ## About release channels
 
@@ -58,7 +58,7 @@ SuzumeMCP のサポート窓口をまとめています。
 | 公式サイト・ドキュメント | <https://suzumemcp.dttjp.com> |
 | アーキテクチャ仕様 | [`suzumemcp/docs/architecture.md`](https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md) |
 | 統合リリース（Stable / PreRelease） | [Releases](https://github.com/SuzumeMCP/suzumemcp/releases) |
-| プラグイン一覧 | [SuzumeMCP/plugins](https://github.com/SuzumeMCP/plugins) |
+| Nodes 一覧 | [SuzumeMCP/nodes](https://github.com/SuzumeMCP/nodes) |
 | APT / DNF の使い方 | [SuzumeMCP/apt](https://github.com/SuzumeMCP/apt) · [SuzumeMCP/rpm](https://github.com/SuzumeMCP/rpm) |
 | 自動更新 JSON | `https://suzumemcp.dttjp.com/update/stable.json` · `https://suzumemcp.dttjp.com/update/prerelease.json` |
 
@@ -68,12 +68,12 @@ SuzumeMCP のサポート窓口をまとめています。
 | :--- | :--- |
 | バグ報告 | 該当リポジトリで **Bug Report** テンプレートから Issue を作成 |
 | 機能要望 | 該当リポジトリで **Feature Request** テンプレートから Issue を作成 |
-| プラグインの要望・登録 | [`plugins`](https://github.com/SuzumeMCP/plugins/issues/new/choose) リポジトリで **Plugin Request** テンプレートから Issue を作成 |
+| Node の要望・登録 | [`nodes`](https://github.com/SuzumeMCP/nodes/issues/new/choose) リポジトリで **Node Request** テンプレートから Issue を作成 |
 | セキュリティ脆弱性 | Issue ではなく [SECURITY.md](SECURITY.md) の手順で非公開報告 |
 | 行動規範違反の報告 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) の手順で非公開報告 |
 | コントリビューションの質問 | [CONTRIBUTING.md](CONTRIBUTING.md) を参照 |
 
-サポート用のメールアドレスはありません。バグ・要望・プラグインは GitHub の Issue、セキュリティ・行動規範は GitHub の非公開脆弱性報告（Private Vulnerability Reporting）／Security Advisories を使ってください。
+サポート用のメールアドレスはありません。バグ・要望・Nodes は GitHub の Issue、セキュリティ・行動規範は GitHub の非公開脆弱性報告（Private Vulnerability Reporting）／Security Advisories を使ってください。
 
 ## リリースチャンネルについて
 

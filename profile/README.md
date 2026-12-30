@@ -8,13 +8,14 @@
 <p align="center">
   <a href="https://suzumemcp.dttjp.com">🌐 Official site</a> ・
   <a href="https://github.com/SuzumeMCP/suzumemcp/releases">🎁 Releases</a> ・
-  <a href="https://github.com/SuzumeMCP/plugins">🧸 Plugins</a> ・
-  <a href="https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md">📚 Architecture</a>
+  <a href="https://github.com/SuzumeMCP/nodes">🧩 Nodes</a> ・
+  <a href="https://github.com/SuzumeMCP/consoles">🖥️ Consoles</a> ・
+  <a href="https://github.com/SuzumeMCP/server/tree/main/docs">📚 Architecture</a>
 </p>
 
-> 🐤 **SuzumeMCP** is an open-source MCP (Model Context Protocol) ecosystem that unites a core engine, cross-platform clients, and plugins in one organization.
+> 🐤 **SuzumeMCP** is an open-source MCP (Model Context Protocol) ecosystem that unites a Server, the Suzume Node Protocol, administrative consoles, and Nodes in one organization.
 >
-> ✨ *MCP, from any device.* — First release coming soon ♪
+> ✨ *MCP, from any device.*
 
 ---
 
@@ -24,16 +25,17 @@
 
 | Repository | Role |
 | :--- | :--- |
-| 🐦 [`.github`](https://github.com/SuzumeMCP/.github) | Organization profile and community health files shared by all repositories (Issue / PR templates, security policy, contribution guide) |
-| 🏠 [`suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | Umbrella repo: overview, architecture spec, API single source of truth, and integrated **Stable** & **PreRelease** releases |
-| 💎 [`core`](https://github.com/SuzumeMCP/core) | Core engine and shared protocol implementation (Go planned) |
-| 🫧 [`web`](https://github.com/SuzumeMCP/web) | WebUI client |
-| 🧸 [`plugins`](https://github.com/SuzumeMCP/plugins) | Plugin registry / index (official & community) |
+| 🐦 [`.github`](https://github.com/SuzumeMCP/.github) | Organization profile, shared community health files, and organization conventions (`docs/`) |
+| 💎 [`server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go engine, four Profiles (MCP / Admin / API / Board), and authoritative specifications in `docs/` |
+| 📡 [`suzume-node-protocol`](https://github.com/SuzumeMCP/suzume-node-protocol) | Official Suzume Node Protocol specification and machine-readable schema bundle (`v0.2.0`) |
+| 🧩 [`nodes`](https://github.com/SuzumeMCP/nodes) | Catalog registry of official and community Nodes (`registry.json`) |
+| 🎛️ [`consoles`](https://github.com/SuzumeMCP/consoles) | Catalog of the administrative consoles — `console-web` and `console-cli` |
+| 🫧 [`console-web`](https://github.com/SuzumeMCP/console-web) | Administrator WebUI / PWA (Admin Profile) |
+| ⌨️ [`console-cli`](https://github.com/SuzumeMCP/console-cli) | `suzumectl` — GUI-free administrator CLI with cross-OS builds |
+| 🏠 [`suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | Umbrella repo: overview, architecture spec, API Single Source of Truth, and integrated **Stable** & **PreRelease** releases |
 | 🌐 [`suzumemcp.github.io`](https://github.com/SuzumeMCP/suzumemcp.github.io) | Landing page, documentation site, and auto-update JSON (`/update/stable.json`, `/update/prerelease.json`) |
 | 🎀 [`apt`](https://github.com/SuzumeMCP/apt) | APT repository metadata & public key for Debian / Ubuntu (`/apt/`) |
 | 🍬 [`rpm`](https://github.com/SuzumeMCP/rpm) | DNF/RPM repository metadata & public key for Fedora / RHEL (`/rpm/`) |
-
-> 📝 `android`, `apple`, `browser`, and `plugin-*` repositories will be added when development starts. Homebrew tap and AUR are managed in their own repositories / `aur.archlinux.org`.
 
 ### 🎁 Release tiers
 
@@ -41,13 +43,14 @@
 | :--- | :--- | :--- | :--- |
 | **Stable** | Normal Releases on [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp/releases) (e.g. `v1.0.0`) | Integrated official release | Auto-update (Stable), APT (stable), DNF (stable), AUR (`suzumemcp-bin`) |
 | **PreRelease** | Pre-releases on `SuzumeMCP/suzumemcp` (e.g. `v1.1.0-rc.1`) | Integrated preview build | Auto-update (PreRelease), APT (prerelease), DNF (prerelease), AUR (`suzumemcp-beta-bin`) |
-| **Alpha / Nightly** | Releases of individual repositories (e.g. `v1.1.0-alpha.1`) | Experimental single-component builds | Manual download only |
+| **Alpha / Nightly** | Releases of individual repositories (e.g. `server` `v1.1.0-alpha.1`) | Experimental single-component builds | Manual download only |
 
 ### 🌐 Distribution
 
 - Official entry URL: <https://suzumemcp.dttjp.com>
 - Auto-update JSON: `https://suzumemcp.dttjp.com/update/stable.json`, `https://suzumemcp.dttjp.com/update/prerelease.json`
 - Package repositories: `https://suzumemcp.dttjp.com/apt/` (APT), `https://suzumemcp.dttjp.com/rpm/` (DNF/RPM)
+- Organization conventions: [`REPOSITORY_LAYOUT.md`](https://github.com/SuzumeMCP/.github/blob/main/docs/REPOSITORY_LAYOUT.md) · [`CONVENTIONS.md`](https://github.com/SuzumeMCP/.github/blob/main/docs/CONVENTIONS.md)
 
 ### 🚧 No official SaaS — self-hosted only
 
@@ -75,16 +78,17 @@ All repositories are licensed under the **Apache License 2.0** — Copyright 202
 
 | リポジトリ | 役割 |
 | :--- | :--- |
-| 🐦 [`.github`](https://github.com/SuzumeMCP/.github) | Organization プロフィールと、全リポジトリ共通のコミュニティファイル（Issue / PR テンプレート・セキュリティポリシー・コントリビューションガイド） |
+| 🐦 [`.github`](https://github.com/SuzumeMCP/.github) | Organization プロフィール、全リポジトリ共通のコミュニティファイル、`docs/` の共通規約 |
+| 💎 [`server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go 製エンジン、4 Profile（MCP / Admin / API / Board）、`docs/` の正本仕様 |
+| 📡 [`suzume-node-protocol`](https://github.com/SuzumeMCP/suzume-node-protocol) | Suzume Node Protocol 公式仕様書・機械可読スキーマバンドル（`v0.2.0`） |
+| 🧩 [`nodes`](https://github.com/SuzumeMCP/nodes) | 公式＆コミュニティ Nodes のカタログレジストリ（`registry.json`） |
+| 🎛️ [`consoles`](https://github.com/SuzumeMCP/consoles) | 管理コンソールのカタログ — `console-web` と `console-cli` |
+| 🫧 [`console-web`](https://github.com/SuzumeMCP/console-web) | 管理者 WebUI / PWA（Admin Profile） |
+| ⌨️ [`console-cli`](https://github.com/SuzumeMCP/console-cli) | `suzumectl` — GUI 依存ゼロの管理者 CLI、クロスコンパイルで全 OS 対応 |
 | 🏠 [`suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | 統括リポジトリ: 総合案内・アーキテクチャ仕様・API の Single Source of Truth・統合 **Stable** / **PreRelease** リリース |
-| 💎 [`core`](https://github.com/SuzumeMCP/core) | コアエンジンと共通プロトコル実装（予定: Go） |
-| 🫧 [`web`](https://github.com/SuzumeMCP/web) | WebUI クライアント |
-| 🧸 [`plugins`](https://github.com/SuzumeMCP/plugins) | プラグインレジストリ（公式＆コミュニティ） |
 | 🌐 [`suzumemcp.github.io`](https://github.com/SuzumeMCP/suzumemcp.github.io) | LP・ドキュメントサイト・自動更新 JSON（`/update/stable.json`, `/update/prerelease.json`） |
 | 🎀 [`apt`](https://github.com/SuzumeMCP/apt) | Debian / Ubuntu 向け APT リポジトリのメタデータ＆公開鍵（`/apt/`） |
 | 🍬 [`rpm`](https://github.com/SuzumeMCP/rpm) | Fedora / RHEL 向け DNF/RPM リポジトリのメタデータ＆公開鍵（`/rpm/`） |
-
-> 📝 `android` / `apple` / `browser` / `plugin-*` リポジトリは、開発開始時に追加します。Homebrew tap と AUR はそれぞれ専用リポジトリ／`aur.archlinux.org` で管理します。
 
 ### 🎁 リリース階層（3段階）
 
@@ -92,13 +96,14 @@ All repositories are licensed under the **Apache License 2.0** — Copyright 202
 | :--- | :--- | :--- | :--- |
 | **Stable** | [`SuzumeMCP/suzumemcp` の Release](https://github.com/SuzumeMCP/suzumemcp/releases)（例 `v1.0.0`） | 全コンポーネントの整合が取れた正式版 | 自動更新（Stable）・APT（stable）・DNF（stable）・AUR（`suzumemcp-bin`） |
 | **PreRelease** | `SuzumeMCP/suzumemcp` の Pre-release（例 `v1.1.0-rc.1`） | 先行統合ビルド | 自動更新（PreRelease）・APT（prerelease）・DNF（prerelease）・AUR（`suzumemcp-beta-bin`） |
-| **Alpha / Nightly** | 各個別リポジトリの Releases（例 `v1.1.0-alpha.1`） | 単体コンポーネントの実験ビルド | 手動ダウンロードのみ |
+| **Alpha / Nightly** | 各個別リポジトリの Releases（例: `server` の `v1.1.0-alpha.1`） | 単体コンポーネントの実験ビルド | 手動ダウンロードのみ |
 
 ### 🌐 配信
 
 - 公式エントリ URL: <https://suzumemcp.dttjp.com>
 - 自動更新 JSON: `https://suzumemcp.dttjp.com/update/stable.json` / `https://suzumemcp.dttjp.com/update/prerelease.json`
 - パッケージリポジトリ: `https://suzumemcp.dttjp.com/apt/`（APT）・`https://suzumemcp.dttjp.com/rpm/`（DNF/RPM）
+- Organization 共通規約: [`REPOSITORY_LAYOUT.md`](https://github.com/SuzumeMCP/.github/blob/main/docs/REPOSITORY_LAYOUT.md) ・ [`CONVENTIONS.md`](https://github.com/SuzumeMCP/.github/blob/main/docs/CONVENTIONS.md)
 
 ### 🚧 公式 SaaS はありません — セルフホスト専用
 
