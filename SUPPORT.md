@@ -15,7 +15,8 @@ Where to find help with SuzumeMCP.
 | :--- | :--- |
 | Project overview & repository list | [SuzumeMCP Organization](https://github.com/SuzumeMCP) |
 | Official site & documentation | <https://suzumemcp.dttjp.com> |
-| Architecture spec | [`suzumemcp/docs/architecture.md`](https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md) |
+| Design & API specifications (authoritative) | [`server/docs/`](https://github.com/SuzumeMCP/server/tree/main/docs) |
+| Release & distribution architecture | [`suzumemcp/docs/architecture.md`](https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md) |
 | Integrated releases (Stable / PreRelease) | [Releases](https://github.com/SuzumeMCP/suzumemcp/releases) |
 | Node list | [SuzumeMCP/nodes](https://github.com/SuzumeMCP/nodes) |
 | APT / DNF usage | [SuzumeMCP/apt](https://github.com/SuzumeMCP/apt) · [SuzumeMCP/rpm](https://github.com/SuzumeMCP/rpm) |
@@ -56,7 +57,8 @@ SuzumeMCP のサポート窓口をまとめています。
 | :--- | :--- |
 | プロジェクト概要・リポジトリ一覧 | [SuzumeMCP Organization](https://github.com/SuzumeMCP) |
 | 公式サイト・ドキュメント | <https://suzumemcp.dttjp.com> |
-| アーキテクチャ仕様 | [`suzumemcp/docs/architecture.md`](https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md) |
+| 設計・API 仕様（正本） | [`server/docs/`](https://github.com/SuzumeMCP/server/tree/main/docs) |
+| リリース・配布アーキテクチャ | [`suzumemcp/docs/architecture.md`](https://github.com/SuzumeMCP/suzumemcp/blob/main/docs/architecture.md) |
 | 統合リリース（Stable / PreRelease） | [Releases](https://github.com/SuzumeMCP/suzumemcp/releases) |
 | Nodes 一覧 | [SuzumeMCP/nodes](https://github.com/SuzumeMCP/nodes) |
 | APT / DNF の使い方 | [SuzumeMCP/apt](https://github.com/SuzumeMCP/apt) · [SuzumeMCP/rpm](https://github.com/SuzumeMCP/rpm) |

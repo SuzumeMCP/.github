@@ -20,7 +20,7 @@
 
 > 🐦 このリポジトリは **SuzumeMCP Organization のプロフィールと、全リポジトリ共通のコミュニティファイル** を管理します。GitHub の仕様により、`profile/README.md` は [SuzumeMCP Organization](https://github.com/SuzumeMCP) のトップに表示され、リポジトリ直下のファイル（Issue / PR テンプレート・行動規範など）は Organization 配下の全リポジトリで既定として使われます。Organization 共通の規約は [`docs/`](docs/) に置いています。
 
-> 🚧 **SuzumeMCP はセルフホスト専用です。** 公式のクラウド版・ホスト版・SaaS 版は存在しません。下の「セルフホスト専用」の節と [NOTICE](NOTICE) の商標条項を見てね。
+> 🚧 **SuzumeMCP はセルフホスト専用です。** 公式のクラウド版・ホスト版・SaaS 版は存在しません。下の「セルフホスト専用」の節と [TRADEMARK.md](https://github.com/SuzumeMCP/.github/blob/main/TRADEMARK.md) の商標方針を見てね。
 
 ## 🗂️ 構成
 
@@ -30,7 +30,8 @@
 | [`docs/REPOSITORY_LAYOUT.md`](docs/REPOSITORY_LAYOUT.md) | Organization のリポジトリ構成と正本マッピング |
 | [`docs/CONVENTIONS.md`](docs/CONVENTIONS.md) | 共通規約：署名鍵の分離・ローテーション・緊急失効、チェックサム／署名検証、自動更新メタデータ |
 | [`LICENSE`](LICENSE) | Apache License 2.0（公式の英語原文そのまま） |
-| [`NOTICE`](NOTICE) | 著作権表示と、Apache License 2.0 第6条に基づく商標・無断ホスティングサービスに関する注意 |
+| [`NOTICE`](NOTICE) | 著作権表示と商標方針への参照 |
+| [`TRADEMARK.md`](TRADEMARK.md) | 商標方針（Apache License 2.0 第6条）: セルフホスト専用、名称・ワードマーク・ロゴの利用 |
 | [`README.md`](README.md) | 英語版 README（English） |
 | [`README.ja.md`](README.ja.md) | このファイル（日本語） |
 | [`SECURITY.md`](SECURITY.md) | セキュリティポリシー — GitHub の非公開脆弱性報告（Private Vulnerability Reporting）で報告 |
@@ -61,13 +62,13 @@
 | リポジトリ | 役割 |
 | :--- | :--- |
 | [`SuzumeMCP/.github`](https://github.com/SuzumeMCP/.github) | Organization プロフィールと全リポジトリ共通のコミュニティファイル（Issue / PR テンプレート・セキュリティポリシー・コントリビューションガイド） |
-| [`SuzumeMCP/server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go 製エンジン、4 Profile（MCP / Admin / API / Board）、`docs/` の正本仕様 |
+| [`SuzumeMCP/server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go 製エンジン、4 Profile（MCP / Console / API / Board）、`docs/` の正本仕様 |
 | [`SuzumeMCP/suzume-node-protocol`](https://github.com/SuzumeMCP/suzume-node-protocol) | Suzume Node Protocol 公式仕様書・機械可読スキーマバンドル（`v0.2.0`） |
 | [`SuzumeMCP/nodes`](https://github.com/SuzumeMCP/nodes) | 公式＆コミュニティ Nodes のカタログレジストリ（`registry.json`） |
 | [`SuzumeMCP/consoles`](https://github.com/SuzumeMCP/consoles) | 管理コンソールのカタログ — `console-web` と `console-cli` をまとめて紹介 |
-| [`SuzumeMCP/console-web`](https://github.com/SuzumeMCP/console-web) | 管理者 WebUI / PWA（Admin Profile） |
+| [`SuzumeMCP/console-web`](https://github.com/SuzumeMCP/console-web) | 管理者 WebUI / PWA（Console Profile） |
 | [`SuzumeMCP/console-cli`](https://github.com/SuzumeMCP/console-cli) | `suzumectl` — GUI 依存ゼロの管理者 CLI、クロスコンパイルで全 OS 対応 |
-| [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | 総合案内・アーキテクチャ仕様・API の Single Source of Truth・統合 Stable / PreRelease リリースの umbrella リポジトリ |
+| [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | 総合案内・リリース／配布アーキテクチャ・統合 Stable / PreRelease リリースの umbrella リポジトリ |
 | [`SuzumeMCP/suzumemcp.github.io`](https://github.com/SuzumeMCP/suzumemcp.github.io) | ランディングページ・ドキュメントサイト・自動更新 JSON（`/update/stable.json`, `/update/prerelease.json`） |
 | [`SuzumeMCP/apt`](https://github.com/SuzumeMCP/apt) | Debian / Ubuntu 向け APT リポジトリのメタデータ＆公開鍵（`/apt/`） |
 | [`SuzumeMCP/rpm`](https://github.com/SuzumeMCP/rpm) | Fedora / RHEL 向け DNF/RPM リポジトリのメタデータ＆公開鍵（`/rpm/`） |
@@ -91,7 +92,7 @@ SuzumeMCP は **セルフホストのソフトウェア** です。SuzumeMCP に
 
 - ✅ 自前のサーバーでの運用、改修、自社製品への組み込み、自社の顧客や従業員への提供は、Apache License 2.0 の下で歓迎します（良識ある企業の利用も歓迎）。
 - ⚠️ SuzumeMCP を使ったサービスを運用する場合でも、SuzumeMCP 公式のサービスであるかのように表示したり、公式の推奨・提携・関連があると示唆したりしないでください。
-- 🚫 **Apache License 2.0 第6条** に基づき、事前の書面による許可なく、「SuzumeMCP」の名称・ワードマーク・ロゴを、ホスティングサービスの名称・ドメイン・ブランディングや、公式の推奨・提携の宣伝に使用することはできません。詳しくは [NOTICE](NOTICE) を見てね。
+- 🚫 **Apache License 2.0 第6条** に基づき、事前の書面による許可なく、「SuzumeMCP」の名称・ワードマーク・ロゴを、ホスティングサービスの名称・ドメイン・ブランディングや、公式の推奨・提携の宣伝に使用することはできません。詳しくは [TRADEMARK.md](https://github.com/SuzumeMCP/.github/blob/main/TRADEMARK.md) と [NOTICE](NOTICE) を見てね。
 
 ## 📜 ライセンス
 

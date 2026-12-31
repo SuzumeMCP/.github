@@ -72,7 +72,7 @@ There is no security contact email address. Please use GitHub Private Vulnerabil
 
 - Download only from official URLs: `https://suzumemcp.dttjp.com` or `https://github.com/SuzumeMCP/.../releases/download/<tag>/...`.
 - Verify the `assets.*.sha256` values in the auto-update JSON.
-- For APT / DNF, enable signature verification with the package repository public key (`https://suzumemcp.dttjp.com/apt/gpg.key` · `https://suzumemcp.dttjp.com/rpm/gpg.key`; GitHub direct links: `https://raw.githubusercontent.com/SuzumeMCP/apt/gh-pages/gpg.key` · `https://raw.githubusercontent.com/SuzumeMCP/rpm/gh-pages/gpg.key`).
+- For APT / DNF, enable signature verification with the package repository public key (`https://suzumemcp.dttjp.com/apt/gpg.key` · `https://suzumemcp.dttjp.com/rpm/gpg.key`; the keys are placed on the `gh-pages` branch at the first release).
 
 ---
 
@@ -145,4 +145,4 @@ SuzumeMCP のすべてのリポジトリで、GitHub の **非公開脆弱性報
 
 - ダウンロードは必ず公式 URL（`https://suzumemcp.dttjp.com` または `https://github.com/SuzumeMCP/.../releases/download/<tag>/...`）から行ってください
 - 自動更新 JSON の `assets.*.sha256` を検証してください
-- APT / DNF はパッケージリポジトリの公開鍵で署名検証を有効にしてください（`https://suzumemcp.dttjp.com/apt/gpg.key` ・ `https://suzumemcp.dttjp.com/rpm/gpg.key`／GitHub 直リンク: `https://raw.githubusercontent.com/SuzumeMCP/apt/gh-pages/gpg.key` ・ `https://raw.githubusercontent.com/SuzumeMCP/rpm/gh-pages/gpg.key`）
+- APT / DNF はパッケージリポジトリの公開鍵で署名検証を有効にしてください（`https://suzumemcp.dttjp.com/apt/gpg.key` ・ `https://suzumemcp.dttjp.com/rpm/gpg.key`。公開鍵は初回リリース時に `gh-pages` へ配置）

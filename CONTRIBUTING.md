@@ -13,7 +13,7 @@ Thank you for your interest in contributing to SuzumeMCP! This guide applies to 
 - All contributions must follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 - **Do not report security vulnerabilities in Issues.** Follow [SECURITY.md](SECURITY.md) and report them privately via GitHub Private Vulnerability Reporting.
 - For questions and support, see [SUPPORT.md](SUPPORT.md).
-- SuzumeMCP is **self-hosted only** — there is no official cloud or SaaS edition. Please do not present your fork or service as an official SuzumeMCP offering (see [`NOTICE`](NOTICE)).
+- SuzumeMCP is **self-hosted only** — there is no official cloud or SaaS edition. Please do not present your fork or service as an official SuzumeMCP offering (see [`TRADEMARK.md`](TRADEMARK.md) and [`NOTICE`](NOTICE)).
 
 ## Development flow
 
@@ -29,12 +29,12 @@ Thank you for your interest in contributing to SuzumeMCP! This guide applies to 
 | Repository | Responsibility |
 | :--- | :--- |
 | `.github` | Organization profile (`profile/README.md`), shared Issue / PR templates and policy documents, and organization conventions (`docs/`) |
-| `suzumemcp` | Umbrella repo: overview, architecture spec (`docs/architecture.md`), API single source of truth (`api/`), integrated releases (Stable / PreRelease) |
-| `server` | SuzumeMCP Server — Go engine, four Profiles (MCP / Admin / API / Board), and authoritative specifications in `docs/` |
+| `suzumemcp` | Umbrella repo: overview, release & distribution architecture (`docs/architecture.md`), integrated releases (Stable / PreRelease) |
+| `server` | SuzumeMCP Server — Go engine, four Profiles (MCP / Console / API / Board), and authoritative specifications in `docs/` |
 | `suzume-node-protocol` | Official Suzume Node Protocol specification and machine-readable schema bundle (`v0.2.0`) |
 | `nodes` | Catalog registry of official and community Nodes (`registry.json`) |
 | `consoles` | Catalog of the administrative consoles — `console-web` and `console-cli` |
-| `console-web` | Administrator WebUI / PWA (Admin Profile) |
+| `console-web` | Administrator WebUI / PWA (Console Profile) |
 | `console-cli` | `suzumectl` — GUI-free administrator CLI with cross-OS builds |
 | `suzumemcp.github.io` | Landing page, docs site, auto-update JSON (`/update/*.json`), GitHub Pages |
 | `apt` | APT metadata and public key for Debian / Ubuntu (`gh-pages` branch) |
@@ -53,7 +53,7 @@ Be mindful of which release tier your change lands in:
 - Keep changes small and focused on one purpose.
 - Write commit messages and PR titles in concise English or Japanese that say what changed.
 - Add tests or verification steps for behavior changes.
-- For changes that affect the spec, update `server/docs/` (authoritative), `suzumemcp/docs/architecture.md`, and `suzumemcp/api/` (the API single source of truth) together.
+- For changes that affect the spec, update `server/docs/` (authoritative for design and API), `suzumemcp/docs/architecture.md` (release and distribution architecture), and `.github/docs/` (organization conventions) together. See `server/docs/suzumemcp-compatibility.md` for the compatibility rules.
 - Do not commit secrets, tokens, or personal information.
 - Do not commit build artifacts or binaries — attach them to Releases instead.
 
@@ -128,7 +128,7 @@ SuzumeMCP へのコントリビューションありがとうございます！�
 - コントリビューションは [行動規範（CODE_OF_CONDUCT.md）](CODE_OF_CONDUCT.md) に従ってください。
 - **セキュリティ脆弱性は Issue に書かないでください。** [SECURITY.md](SECURITY.md) の手順で、GitHub の非公開脆弱性報告（Private Vulnerability Reporting）から報告してください。
 - 質問・サポートは [SUPPORT.md](SUPPORT.md) を参照してください。
-- SuzumeMCP は **セルフホスト専用** です — 公式のクラウド版・SaaS 版はありません。フォークやサービスを公式の SuzumeMCP であるかのように表示しないでください（[`NOTICE`](NOTICE) 参照）。
+- SuzumeMCP は **セルフホスト専用** です — 公式のクラウド版・SaaS 版はありません。フォークやサービスを公式の SuzumeMCP であるかのように表示しないでください（[`TRADEMARK.md`](TRADEMARK.md)・[`NOTICE`](NOTICE) 参照）。
 
 ## 開発の流れ
 
@@ -144,12 +144,12 @@ SuzumeMCP へのコントリビューションありがとうございます！�
 | リポジトリ | 責務 |
 | :--- | :--- |
 | `.github` | Org プロフィール（`profile/README.md`）、共通の Issue / PR テンプレート・方針文書、`docs/` の共通規約 |
-| `suzumemcp` | 統括・総合案内・アーキテクチャ仕様（`docs/architecture.md`）・API の Single Source of Truth（`api/`）・統合リリース（Stable / PreRelease） |
-| `server` | SuzumeMCP Server — Go 製エンジン、4 Profile（MCP / Admin / API / Board）、`docs/` の正本仕様 |
+| `suzumemcp` | 総合案内・配布／リリースアーキテクチャ（`docs/architecture.md`）・統合リリース（Stable / PreRelease） |
+| `server` | SuzumeMCP Server — Go 製エンジン、4 Profile（MCP / Console / API / Board）、`docs/` の正本仕様 |
 | `suzume-node-protocol` | Suzume Node Protocol 公式仕様書・機械可読スキーマバンドル（`v0.2.0`） |
 | `nodes` | 公式＆コミュニティ Nodes のカタログレジストリ（`registry.json`） |
 | `consoles` | 管理コンソールのカタログ — `console-web` と `console-cli` |
-| `console-web` | 管理者 WebUI / PWA（Admin Profile） |
+| `console-web` | 管理者 WebUI / PWA（Console Profile） |
 | `console-cli` | `suzumectl` — GUI 依存ゼロの管理者 CLI、クロスコンパイルで全 OS 対応 |
 | `suzumemcp.github.io` | LP・ドキュメントサイト・自動更新 JSON（`/update/*.json`）・GitHub Pages |
 | `apt` | Debian/Ubuntu 向け APT メタデータと公開鍵（`gh-pages` ブランチ） |
@@ -168,7 +168,7 @@ SuzumeMCP へのコントリビューションありがとうございます！�
 - 変更は目的ごとに小さく分ける
 - コミットメッセージ・PR タイトルは、何をしたかが分かる簡潔な英語または日本語で
 - 動作変更にはテスト・確認手順を添える
-- 仕様に関わる変更は `server/docs/`（正本）・`suzumemcp/docs/architecture.md`・`suzumemcp/api/`（API の Single Source of Truth）を同時に更新する
+- 仕様に関わる変更は `server/docs/`（設計・API の正本）・`suzumemcp/docs/architecture.md`（配布・リリースアーキテクチャ）・`.github/docs/`（Org 共通規約）を同時に更新する。互換性ルールは `server/docs/suzumemcp-compatibility.md` を参照
 - シークレット・トークン・個人情報をコミットしない
 - 生成物・バイナリはコミットせず、Releases に添付する
 

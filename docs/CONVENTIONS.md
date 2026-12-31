@@ -11,9 +11,9 @@
 | --- | --- | --- | --- |
 | **プロトコル契約鍵（SNP 鍵）** | Ed25519 | `suzume-node-protocol` の契約 JSON / SPEC / `disabled[]` キルスイッチ | **オフライン保管・手動署名**（暗号化 USB 2 箇所＋PW マネージャー退避。CI Secrets に置かない） |
 | **製品リリース鍵** | Ed25519 | `suzumemcp` / `server` / `console-cli` / `node-*` バイナリ・`SHA256SUMS.txt` | **GitHub Actions `release` Environment Secrets ＋ Required Reviewers 承認** |
-| **APT / RPM 署名鍵** | OpenPGP | `apt` / `rpm` リポジトリメタデータ（`gpg.key`） | オフライン主鍵＋CI 用副鍵。公開鍵を `suzumemcp.github.io/gpg.key` と各リポルートに同一配置 |
+| **APT / RPM 署名鍵** | OpenPGP | `apt` / `rpm` リポジトリメタデータ（`gpg.key`） | オフライン主鍵＋CI 用副鍵。公開鍵を `https://suzumemcp.dttjp.com/apt/gpg.key`・`https://suzumemcp.dttjp.com/rpm/gpg.key`（各リポジトリの `gh-pages` ルート）に同一配置（初回リリース時に配置） |
 | **ブレイクグラス予備鍵** | Ed25519 | 主鍵（SNP / 製品リリース）漏えい時の緊急失効署名専用 | **完全オフライン退避**。公開鍵をクライアントに 2 鍵目として事前埋め込み |
-| **端末認証鍵（Admin / Node）** | **ECDSA P-256** (`ecdsa-p256-sha256` / `ES256`) | `/node/v0`・`/admin/v0` の RFC 9421 署名・DPoP | 各端末 OS キーストア（秘密鍵は端末外へ出さない） |
+| **端末認証鍵（Console / Node）** | **ECDSA P-256** (`ecdsa-p256-sha256` / `ES256`) | `/node/v0`・`/console/v0` の RFC 9421 署名・DPoP | 各端末 OS キーストア（秘密鍵は端末外へ出さない） |
 
 ## 2. 鍵メタデータ・ローテーション・緊急失効
 
@@ -38,7 +38,19 @@
 
 ## 4. 自動更新メタデータ（`update/{stable,prerelease}.json`）
 
-- **公開 URL は現行維持**: `https://suzumemcp.github.io/update/{stable,prerelease}.json`（`prerelease` チャンネル表現のため `releases/latest/download/` は使わない）。
+- **公開 URL**: `https://suzumemcp.dttjp.com/update/{stable,prerelease}.json`（`prerelease` チャンネル表現のため `releases/latest/download/` は使わない）。
 - **手編集禁止**: `suzumemcp` Release 公開時に CI が `stable.json` / `prerelease.json`（＋ `.sig`）を自動生成して Pages 側へ同期する。
-- **必須フィールド**: `version`, `channel`, `released_at`, `bundle_url`, `manifest_url`, `sha256`, `sig_url`, `key_id`, `min_snp_version`, `max_snp_major`。
+- **フィールド（実物の `update/*.json` に合わせる）**: `channel`（`stable` / `prerelease`）, `version`, `published_at`, `release_notes_url`, `assets`（キーは配布ターゲット。例: `linux-amd64` / `linux-arm64` / `windows-amd64` / `android`、各値は `{ "url", "sha256" }`）。未リリース時は `version: "0.0.0"`, `published_at: null`, `assets: {}`, `status: "no_release_yet"` のプレースホルダを置く。
 - クライアントは `update/*.json` を未信頼ポインタとして扱い、参照先 `release-manifest.json.sig` を必ずピン留め鍵で検証する。
+
+## 5. 互換性ルール（要約）
+
+正本は [`server/docs/suzumemcp-compatibility.md`](https://github.com/SuzumeMCP/server/blob/main/docs/suzumemcp-compatibility.md)。要点のみここに置く。
+
+- 追加（項目・イベント・選択肢・フィールド）は互換。読み手は未知の項目・イベント・選択肢を無視する。
+- 削除・改名・型や意味の変更・必須項目の省略は破壊的変更。
+- 廃止は新旧併存＋非推奨告知（`Deprecation` / `Sunset` ヘッダ、Profile の `status: "deprecated"` と `deprecated_at` / `sunset_at`）を経てから削除する。緊急のセキュリティ対応は例外。
+- 非推奨の予告は `status: "deprecated"`（`deprecated_at` 到達）時点から全レスポンスに付与する（RFC 9745 / RFC 8594）。
+- 0.x の間は破壊的変更があり得る。
+- 古いネイティブアプリ（Console 向け Android / iOS 等）のサポート期間は廃止告知から 6 か月以上。
+- プロトコル別方針（MCP / SNP / Board / Console）と `GET /api/v0/meta` の `api_version`・`features` 確認、イベント・フックは同文書の §3〜§5 を参照。

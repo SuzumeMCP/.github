@@ -20,7 +20,7 @@
 
 > 🐦 This repository manages the **SuzumeMCP Organization profile and the community health files shared by all repositories**. By GitHub's design, `profile/README.md` is displayed on the [SuzumeMCP Organization](https://github.com/SuzumeMCP) top page, and the files at the repository root (Issue / PR templates, Code of Conduct, etc.) become the defaults for every repository in the Organization. Organization-wide conventions live in [`docs/`](docs/).
 
-> 🚧 **SuzumeMCP is self-hosted only.** There is NO official cloud, hosted, or SaaS edition. See the "Self-hosted only" section below and [NOTICE](NOTICE) for the trademark terms.
+> 🚧 **SuzumeMCP is self-hosted only.** There is NO official cloud, hosted, or SaaS edition. See the "Self-hosted only" section below and [TRADEMARK.md](https://github.com/SuzumeMCP/.github/blob/main/TRADEMARK.md) for the trademark terms.
 
 ## 🗂️ Contents
 
@@ -30,7 +30,8 @@
 | [`docs/REPOSITORY_LAYOUT.md`](docs/REPOSITORY_LAYOUT.md) | Organization repository layout and source-of-truth mapping |
 | [`docs/CONVENTIONS.md`](docs/CONVENTIONS.md) | Shared conventions: signing key separation, rotation and emergency revocation, checksum/signature verification, update metadata |
 | [`LICENSE`](LICENSE) | Apache License 2.0 (verbatim official English text) |
-| [`NOTICE`](NOTICE) | Copyright notice, and the Apache 2.0 §6 trademark / no-unauthorized-hosted-service notice |
+| [`NOTICE`](NOTICE) | Copyright notice and reference to the trademark policy |
+| [`TRADEMARK.md`](TRADEMARK.md) | Trademark policy (Apache License 2.0 §6): self-hosted only, name / wordmark / logo usage |
 | [`README.md`](README.md) | This file (English) |
 | [`README.ja.md`](README.ja.md) | Japanese README (日本語) |
 | [`SECURITY.md`](SECURITY.md) | Security policy — report vulnerabilities privately via GitHub Private Vulnerability Reporting |
@@ -61,13 +62,13 @@ Please make changes to templates and policies through a Pull Request. Contributi
 | Repository | Role |
 | :--- | :--- |
 | [`SuzumeMCP/.github`](https://github.com/SuzumeMCP/.github) | Organization profile and shared community health files (Issue / PR templates, security policy, contribution guide) |
-| [`SuzumeMCP/server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go engine, four Profiles (MCP / Admin / API / Board), and the specifications in `docs/` |
+| [`SuzumeMCP/server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go engine, four Profiles (MCP / Console / API / Board), and the specifications in `docs/` |
 | [`SuzumeMCP/suzume-node-protocol`](https://github.com/SuzumeMCP/suzume-node-protocol) | Official Suzume Node Protocol specification and machine-readable schema bundle (`v0.2.0`) |
 | [`SuzumeMCP/nodes`](https://github.com/SuzumeMCP/nodes) | Catalog registry of official and community Nodes (`registry.json`) |
 | [`SuzumeMCP/consoles`](https://github.com/SuzumeMCP/consoles) | Catalog of the administrative consoles — `console-web` and `console-cli` |
-| [`SuzumeMCP/console-web`](https://github.com/SuzumeMCP/console-web) | Administrator WebUI / PWA (Admin Profile) |
+| [`SuzumeMCP/console-web`](https://github.com/SuzumeMCP/console-web) | Administrator WebUI / PWA (Console Profile) |
 | [`SuzumeMCP/console-cli`](https://github.com/SuzumeMCP/console-cli) | `suzumectl` — GUI-free administrator CLI with cross-OS builds |
-| [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | Umbrella repository: overview, architecture spec, API Single Source of Truth, and integrated Stable / PreRelease releases |
+| [`SuzumeMCP/suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | Umbrella repository: overview, release & distribution architecture, and integrated Stable / PreRelease releases |
 | [`SuzumeMCP/suzumemcp.github.io`](https://github.com/SuzumeMCP/suzumemcp.github.io) | Landing page, documentation site, and auto-update JSON (`/update/stable.json`, `/update/prerelease.json`) |
 | [`SuzumeMCP/apt`](https://github.com/SuzumeMCP/apt) | APT repository metadata and public key for Debian / Ubuntu (`/apt/`) |
 | [`SuzumeMCP/rpm`](https://github.com/SuzumeMCP/rpm) | DNF/RPM repository metadata and public key for Fedora / RHEL (`/rpm/`) |
@@ -91,7 +92,7 @@ SuzumeMCP is **self-hosted software**. There is **no official cloud, hosted, or 
 
 - ✅ Running SuzumeMCP on your own servers, modifying it, embedding it in your own products, or offering it to your own customers or employees is welcome under the Apache License 2.0 — including use by reputable companies.
 - ⚠️ If you run a service based on SuzumeMCP, do not present it as an official SuzumeMCP service or imply endorsement, partnership, or affiliation.
-- 🚫 Under **Apache License 2.0 Section 6**, the "SuzumeMCP" name, wordmark, and logos may not be used in the name, domain, or branding of a hosted service, or in claims of official endorsement / affiliation, without prior written permission. See [NOTICE](NOTICE).
+- 🚫 Under **Apache License 2.0 Section 6**, the "SuzumeMCP" name, wordmark, and logos may not be used in the name, domain, or branding of a hosted service, or in claims of official endorsement / affiliation, without prior written permission. See [TRADEMARK.md](https://github.com/SuzumeMCP/.github/blob/main/TRADEMARK.md) and [NOTICE](NOTICE).
 
 ## 📜 License
 

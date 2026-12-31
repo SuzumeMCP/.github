@@ -26,13 +26,13 @@
 | Repository | Role |
 | :--- | :--- |
 | 🐦 [`.github`](https://github.com/SuzumeMCP/.github) | Organization profile, shared community health files, and organization conventions (`docs/`) |
-| 💎 [`server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go engine, four Profiles (MCP / Admin / API / Board), and authoritative specifications in `docs/` |
+| 💎 [`server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go engine, four Profiles (MCP / Console / API / Board), and authoritative specifications in `docs/` |
 | 📡 [`suzume-node-protocol`](https://github.com/SuzumeMCP/suzume-node-protocol) | Official Suzume Node Protocol specification and machine-readable schema bundle (`v0.2.0`) |
 | 🧩 [`nodes`](https://github.com/SuzumeMCP/nodes) | Catalog registry of official and community Nodes (`registry.json`) |
 | 🎛️ [`consoles`](https://github.com/SuzumeMCP/consoles) | Catalog of the administrative consoles — `console-web` and `console-cli` |
-| 🫧 [`console-web`](https://github.com/SuzumeMCP/console-web) | Administrator WebUI / PWA (Admin Profile) |
+| 🫧 [`console-web`](https://github.com/SuzumeMCP/console-web) | Administrator WebUI / PWA (Console Profile) |
 | ⌨️ [`console-cli`](https://github.com/SuzumeMCP/console-cli) | `suzumectl` — GUI-free administrator CLI with cross-OS builds |
-| 🏠 [`suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | Umbrella repo: overview, architecture spec, API Single Source of Truth, and integrated **Stable** & **PreRelease** releases |
+| 🏠 [`suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | Umbrella repo: overview, release & distribution architecture, and integrated **Stable** & **PreRelease** releases |
 | 🌐 [`suzumemcp.github.io`](https://github.com/SuzumeMCP/suzumemcp.github.io) | Landing page, documentation site, and auto-update JSON (`/update/stable.json`, `/update/prerelease.json`) |
 | 🎀 [`apt`](https://github.com/SuzumeMCP/apt) | APT repository metadata & public key for Debian / Ubuntu (`/apt/`) |
 | 🍬 [`rpm`](https://github.com/SuzumeMCP/rpm) | DNF/RPM repository metadata & public key for Fedora / RHEL (`/rpm/`) |
@@ -58,7 +58,7 @@
 
 - ✅ Self-hosting, modifying, embedding in your own products, and offering it to your own customers or employees are welcome under the Apache License 2.0 — including use by reputable companies.
 - ⚠️ If you run a service based on SuzumeMCP, do not present it as an official SuzumeMCP service or imply endorsement, partnership, or affiliation.
-- 🚫 Under **Apache License 2.0 Section 6**, the "SuzumeMCP" name, wordmark, and logos may not be used in the name, domain, or branding of a hosted service, or in claims of official endorsement / affiliation, without prior written permission. See [`NOTICE`](https://github.com/SuzumeMCP/.github/blob/main/NOTICE).
+- 🚫 Under **Apache License 2.0 Section 6**, the "SuzumeMCP" name, wordmark, and logos may not be used in the name, domain, or branding of a hosted service, or in claims of official endorsement / affiliation, without prior written permission. See [`TRADEMARK.md`](https://github.com/SuzumeMCP/.github/blob/main/TRADEMARK.md) and [`NOTICE`](https://github.com/SuzumeMCP/.github/blob/main/NOTICE).
 
 ### 🤝 Get involved
 
@@ -79,13 +79,13 @@ All repositories are licensed under the **Apache License 2.0** — Copyright 202
 | リポジトリ | 役割 |
 | :--- | :--- |
 | 🐦 [`.github`](https://github.com/SuzumeMCP/.github) | Organization プロフィール、全リポジトリ共通のコミュニティファイル、`docs/` の共通規約 |
-| 💎 [`server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go 製エンジン、4 Profile（MCP / Admin / API / Board）、`docs/` の正本仕様 |
+| 💎 [`server`](https://github.com/SuzumeMCP/server) | SuzumeMCP Server — Go 製エンジン、4 Profile（MCP / Console / API / Board）、`docs/` の正本仕様 |
 | 📡 [`suzume-node-protocol`](https://github.com/SuzumeMCP/suzume-node-protocol) | Suzume Node Protocol 公式仕様書・機械可読スキーマバンドル（`v0.2.0`） |
 | 🧩 [`nodes`](https://github.com/SuzumeMCP/nodes) | 公式＆コミュニティ Nodes のカタログレジストリ（`registry.json`） |
 | 🎛️ [`consoles`](https://github.com/SuzumeMCP/consoles) | 管理コンソールのカタログ — `console-web` と `console-cli` |
-| 🫧 [`console-web`](https://github.com/SuzumeMCP/console-web) | 管理者 WebUI / PWA（Admin Profile） |
+| 🫧 [`console-web`](https://github.com/SuzumeMCP/console-web) | 管理者 WebUI / PWA（Console Profile） |
 | ⌨️ [`console-cli`](https://github.com/SuzumeMCP/console-cli) | `suzumectl` — GUI 依存ゼロの管理者 CLI、クロスコンパイルで全 OS 対応 |
-| 🏠 [`suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | 統括リポジトリ: 総合案内・アーキテクチャ仕様・API の Single Source of Truth・統合 **Stable** / **PreRelease** リリース |
+| 🏠 [`suzumemcp`](https://github.com/SuzumeMCP/suzumemcp) | 統括リポジトリ: 総合案内・リリース／配布アーキテクチャ・統合 **Stable** / **PreRelease** リリース |
 | 🌐 [`suzumemcp.github.io`](https://github.com/SuzumeMCP/suzumemcp.github.io) | LP・ドキュメントサイト・自動更新 JSON（`/update/stable.json`, `/update/prerelease.json`） |
 | 🎀 [`apt`](https://github.com/SuzumeMCP/apt) | Debian / Ubuntu 向け APT リポジトリのメタデータ＆公開鍵（`/apt/`） |
 | 🍬 [`rpm`](https://github.com/SuzumeMCP/rpm) | Fedora / RHEL 向け DNF/RPM リポジトリのメタデータ＆公開鍵（`/rpm/`） |
@@ -111,7 +111,7 @@ All repositories are licensed under the **Apache License 2.0** — Copyright 202
 
 - ✅ セルフホスト、改修、自社製品への組み込み、自社の顧客や従業員への提供は、Apache License 2.0 の下で歓迎します（良識ある企業の利用も歓迎）。
 - ⚠️ SuzumeMCP を使ったサービスを運用する場合でも、SuzumeMCP 公式のサービスであるかのように表示したり、公式の推奨・提携・関連があると示唆したりしないでください。
-- 🚫 **Apache License 2.0 第6条** に基づき、事前の書面による許可なく、「SuzumeMCP」の名称・ワードマーク・ロゴを、ホスティングサービスの名称・ドメイン・ブランディングや、公式の推奨・提携の宣伝に使用することはできません。詳しくは [`NOTICE`](https://github.com/SuzumeMCP/.github/blob/main/NOTICE) を参照してください。
+- 🚫 **Apache License 2.0 第6条** に基づき、事前の書面による許可なく、「SuzumeMCP」の名称・ワードマーク・ロゴを、ホスティングサービスの名称・ドメイン・ブランディングや、公式の推奨・提携の宣伝に使用することはできません。詳しくは [`TRADEMARK.md`](https://github.com/SuzumeMCP/.github/blob/main/TRADEMARK.md) と [`NOTICE`](https://github.com/SuzumeMCP/.github/blob/main/NOTICE) を参照してください。
 
 ### 🤝 参加する
 
